@@ -78,7 +78,7 @@
       </control>
       <control>
         <description>Case sensitivity</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>3</id>
         <label>Case sensitive</label>
         <textYOff>10</textYOff>

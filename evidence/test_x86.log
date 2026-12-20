@@ -1,0 +1,13 @@
+SHOT C:\OpenCode\Fidelity\evidence\x86-Fidelity-Skin_default.png 388210 rc 0
+SKIN [2026-12-20 19:50:11,030] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default
+ERRORS 22 MISSING 2 LOG_LINES 1624
+ERR [2026-12-20 19:50:14,980] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,982] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,992] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,994] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,995] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,996] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,997] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+ERR [2026-12-20 19:50:14,998] [Error  ] [MPMain   ] [ERROR] - Unable to load control. exception:System.NullReferenceException: Der Objektverweis wurde nicht auf eine Objektinstanz festgelegt.
+MISS [2026-12-20 19:50:23,274] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 19:51:00,014] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

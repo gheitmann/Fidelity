@@ -1,0 +1,9 @@
+SHOT C:\OpenCode\Fidelity\evidence\x64-Fidelity-Skin_default.png 383848 rc 0
+SKIN [2026-12-20 19:48:46,692] [Log    ] [MPMain   ] [INFO ] - Main: Skin is Fidelity 1.4 using theme Skin default
+ERRORS 1 MISSING 5 LOG_LINES 1415
+ERR [2026-12-20 19:48:48,985] [Error  ] [MPMain   ] [ERROR] - Could not decrypt config string!
+MISS [2026-12-20 19:48:49,575] [Log    ] [17       ] [INFO ] - GUIWindowManager: Could not find window 9811
+MISS [2026-12-20 19:48:54,829] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 2012
+MISS [2026-12-20 19:48:54,863] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 19:49:00,015] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950
+MISS [2026-12-20 19:50:00,009] [Log    ] [MPMain   ] [INFO ] - GUIWindowManager: Could not find window 87950

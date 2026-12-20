@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>704</id>
   <defaultcontrol>21</defaultcontrol>
@@ -57,7 +57,7 @@
       </control>
       <control>
         <description>Enable Subtitles</description>
-        <type>togglebutton</type>
+        <type>button</type>
          <textYOff>5</textYOff>
         <textXOff>100</textXOff>
         <id>22</id>
@@ -80,7 +80,7 @@
       </control>
       <control>
         <description>Turn Off DXVA</description>
-        <type>togglebutton</type>
+        <type>button</type>
          <textYOff>5</textYOff>
         <textXOff>110</textXOff>
         <id>23</id>

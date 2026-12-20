@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>703</id>
   <defaultcontrol>24</defaultcontrol>
@@ -64,7 +64,7 @@
       </control>
       <control>
         <description>Subtitles On/Off</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>31</id>
         <textYOff>5</textYOff>
         <textXOff>100</textXOff>

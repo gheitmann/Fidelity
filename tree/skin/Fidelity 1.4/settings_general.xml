@@ -40,7 +40,7 @@
       </control>
       <control>
         <description>Start in fullscreen mode</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <textYOff>5</textYOff>
         <textXOff>55</textXOff>
         <id>12</id>
@@ -50,7 +50,7 @@
       </control>
       <control>
         <description>Screensaver</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <textYOff>5</textYOff>
         <textXOff>100</textXOff>
         <id>13</id>

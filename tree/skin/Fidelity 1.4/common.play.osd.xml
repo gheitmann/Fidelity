@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <controls>
      <control>
@@ -155,7 +155,7 @@
    </control>
     <control>
         <description>Video Position Menu</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>220</id>
         <posX>1132</posX>
         <posY>520</posY>
@@ -174,7 +174,7 @@
       </control>
     <control>
       <description>Subtitles Menu</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>218</id>
       <posX>1182</posX>
       <posY>520</posY>
@@ -279,7 +279,7 @@
     </control>
     <control>
       <description>Skip Bwd</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>210</id>
       <posX>190</posX>
       <posY>642</posY>
@@ -301,7 +301,7 @@
     </control>
     <control>
       <description>Rewind</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>211</id>
       <posX>97</posX>
       <posY>578</posY>
@@ -343,7 +343,7 @@
     </control>
     <control>
       <description>Fast Forward</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>214</id>
       <posX>284</posX>
       <posY>578</posY>
@@ -365,7 +365,7 @@
     </control>
     <control>
       <description>Skip Fwd</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>215</id>
       <posX>190</posX>
       <posY>513</posY>
@@ -387,7 +387,7 @@
     </control>
     <control>
       <description>Mute</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>216</id>
       <posX>254</posX>
       <posY>622</posY>
@@ -409,7 +409,7 @@
     </control>
     <control>
       <description>Bookmarks Menu</description>
-      <type>togglebutton</type>
+      <type>button</type>
       <id>219</id>
       <posX>256</posX>
       <posY>537</posY>

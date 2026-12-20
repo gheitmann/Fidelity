@@ -176,7 +176,7 @@
             <control>
                 <id>8</id>
                 <description>Wait until TV Recording finished</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onleft>8</onleft>
                 <onright>8</onright>
                 <onup>7</onup>
@@ -194,7 +194,7 @@
             <control>
                 <id>9</id>
                 <description>Volume Reduction</description>
-                <type>togglebutton</type>
+                <type>button</type>
                 <onleft>9</onleft>
                 <onright>9</onright>
                 <onup>8</onup>

@@ -175,7 +175,7 @@
 			  </control>
 			  <control>
 				<description>Random Fanart</description>
-				<type>togglebutton</type>
+				<type>button</type>
 				<id>13</id>
 				<onleft>50</onleft>
 				<onright>50</onright>

@@ -16,7 +16,7 @@
           <textalign>center</textalign>
           <control>
 			<description>TV On/Off button</description>
-			<type>togglebutton</type>
+			<type>button</type>
 			<id>8</id>
 			<posX>0</posX>
     		<posY>119</posY>

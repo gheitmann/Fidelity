@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>7776</id>
   <defaultcontrol>10</defaultcontrol>
@@ -31,7 +31,7 @@
       </control>
       <control>
         <description>Sounds</description>
-        <type>togglebutton</type>
+        <type>button</type>
         <id>4</id>
         <label>19004</label>
         <textYOff>10</textYOff>

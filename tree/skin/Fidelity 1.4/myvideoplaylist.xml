@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>28</id>
   <defaultcontrol>2</defaultcontrol>
@@ -72,7 +72,7 @@
           </control>
           <control>
             <description>Repeat on/off button</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <id>30</id>
             <label>486</label>
 			<onleft>50</onleft>

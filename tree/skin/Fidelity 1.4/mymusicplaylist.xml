@@ -72,7 +72,7 @@
           </control>
           <control>
             <description>Repeat on/off button</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <id>30</id>
             <label>486</label>
 			<onleft>50</onleft>
@@ -143,7 +143,7 @@
           </control>
           <control>
             <description>scrobble on/off button</description>
-            <type>togglebutton</type>
+            <type>button</type>
             <id>27</id>
             <label>33000</label>
 			<onleft>50</onleft>
