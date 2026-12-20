@@ -1,0 +1,2573 @@
+<?xml version="1.0" standalone="yes"?>
+<window>
+	<id>35</id>
+	<defaultcontrol>6</defaultcontrol>
+	 <allowoverlay>yes</allowoverlay>
+	 <controls>
+	 <import>common.backgroundcolour.xml</import>
+    <import>common.window.basic.xml</import>
+    <import>common.time.xml</import>
+		<control>
+			<description>Big text</description>
+			<type>fadelabel</type>
+			<id>200</id>
+			<posX>285</posX>
+            <posY>190</posY>
+            <width>711</width>
+			<label>#highlightedbutton</label>
+			<align>center</align>
+			<font>font32</font>
+			<textcolor>30ffffff</textcolor>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="500">WindowClose</animation>
+		</control>
+
+<!-- ***** Plugins *************************** -->
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>332</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>913</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>66</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>609</ondown>
+			<visible>Control.IsVisible(2)</visible>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>22</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>332</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>913</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>66</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>609</ondown>
+			<visible>Control.IsVisible(22)</visible>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>222</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>332</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>913</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>66</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>609</ondown>
+			<visible>Control.IsVisible(222)</visible>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>2</id>
+          <posX>767</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Plugin</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <animation effect="slide" start="0,0" end="-229,0" time="400" reversible="false">visible</animation>
+          <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+          <visible>Control.HasFocus(2)</visible>
+        </control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(3)</visible>
+			<animation effect="slide" start="-229,0" end="-458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(4)</visible>
+			<animation effect="slide" start="-458,0" end="-687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(5)</visible>
+			<animation effect="slide" start="458,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>2</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>34</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(6)</visible>
+			<animation effect="slide" start="229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+
+
+<!-- ***** Video *************************** -->
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>22</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>602</ondown>
+			<visible>Control.IsVisible(3)</visible>
+		</control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>33</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>22</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>602</ondown>
+			<visible>Control.IsVisible(33)</visible>
+		</control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>333</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>22</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>602</ondown>
+			<visible>Control.IsVisible(333)</visible>
+		</control>
+
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(2)</visible>
+			<animation effect="slide" start="0,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>3</id>
+          <posX>996</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Video</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(3)</visible>
+		  <animation effect="slide" start="-229,0" end="-458,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+         <control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(4)</visible>
+			<animation effect="slide" start="-458,0" end="-687,0" time="400" reversible="false">visible</animation>
+		</control>
+        <control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(5)</visible>
+			<animation effect="slide" start="-687,0" end="-916,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>3</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(6)</visible>
+			<animation effect="slide" start="229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+
+
+<!-- ***** Pictures *************************** -->
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>2</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>33</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<visible>Control.IsVisible(4)</visible>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>44</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>2</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>33</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<visible>Control.IsVisible(44)</visible>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>444</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>2</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>33</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<visible>Control.IsVisible(444)</visible>
+		</control>
+
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(2)</visible>
+			<animation effect="slide" start="1145,0" end="916,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(3)</visible>
+			<animation effect="slide" start="916,0" end="687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>4</id>
+          <posX>80</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Pictures</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(4)</visible>
+	      <animation effect="slide" start="687,0" end="458,0" time="400" reversible="false">visible</animation>
+	      <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(5)</visible>
+			<animation effect="slide" start="458,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>4</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(6)</visible>
+			<animation effect="slide" start="229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Music *************************** -->
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>44</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>607</ondown>
+			<visible>Control.IsVisible(5)</visible>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>55</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>44</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>607</ondown>
+			<visible>Control.IsVisible(55)</visible>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>555</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>44</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>607</ondown>
+			<visible>Control.IsVisible(555)</visible>
+		</control>
+
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(2)</visible>
+			<animation effect="slide" start="0,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(3)</visible>
+			<animation effect="slide" start="916,0" end="687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(4)</visible>
+			<animation effect="slide" start="687,0" end="458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>4</id>
+          <posX>309</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Music</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>20</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(5)</visible>
+		  <animation effect="slide" start="458,0" end="229,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>5</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(6)</visible>
+			<animation effect="slide" start="229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** TV *************************** -->
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>55</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>604</ondown>
+			<visible>Control.IsVisible(6)</visible>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>66</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>55</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>604</ondown>
+			<visible>Control.IsVisible(66)</visible>
+		</control>
+    <control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>666</id>
+			<posX>0</posX>
+			<posY>0</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>-</textureFocus>
+			<textureNoFocus>-</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>55</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>604</ondown>
+			<visible>Control.IsVisible(666)</visible>
+		</control>
+
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(2)</visible>
+			<animation effect="slide" start="0,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(3)</visible>
+			<animation effect="slide" start="-229,0" end="-458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(4)</visible>
+			<animation effect="slide" start="687,0" end="458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>6</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(5)</visible>
+			<animation effect="slide" start="458,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>6</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>TV</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>true</randomize>
+         <visible>Control.HasFocus(6)</visible>
+	     <animation effect="slide" start="229,0" end="0,0" time="400" reversible="false">visible</animation>
+	     <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+
+<!-- ***** Pictures Anti-clockwise*************************** -->
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>22</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(55)</visible>
+			<animation effect="slide" start="0,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>22</id>
+          <posX>80</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Pictures</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(44)</visible>
+		  <animation effect="slide" start="229,0" end="458,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>22</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(33)</visible>
+			<animation effect="slide" start="458,0" end="687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>22</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(22)</visible>
+			<animation effect="slide" start="687,0" end="916,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>22</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>21</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(66)</visible>
+			<animation effect="slide" start="-229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Music Anti-clockwise*************************** -->
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>33</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(66)</visible>
+			<animation effect="slide" start="-229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>33</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(22)</visible>
+			<animation effect="slide" start="-458,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>33</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(33)</visible>
+			<animation effect="slide" start="458,0" end="687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>33</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(44)</visible>
+			<animation effect="slide" start="229,0" end="458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>33</id>
+          <posX>309</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Music</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>20</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(55)</visible>
+		  <animation effect="slide" start="0,0" end="229,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+
+<!-- ***** TV Anti-clockwise*************************** -->
+       <control>
+          <type>multiimage</type>
+          <id>44</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>TV</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>true</randomize>
+          <visible>Control.HasFocus(66)</visible>
+		  <animation effect="slide" start="-229,0" end="0,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>44</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(22)</visible>
+			<animation effect="slide" start="-458,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>44</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(33)</visible>
+			<animation effect="slide" start="-678,0" end="-458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>44</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(44)</visible>
+			<animation effect="slide" start="229,0" end="458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>44</id>
+			<posX>538</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(55)</visible>
+			<animation effect="slide" start="0,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Plugins Anti-clockwise*************************** -->
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>55</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(66)</visible>
+			<animation effect="slide" start="-229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>55</id>
+          <posX>767</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Plugin</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(22)</visible>
+		  <animation effect="slide" start="-458,0" end="-229,0" time="400" reversible="false">visible</animation>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>55</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(33)</visible>
+			<animation effect="slide" start="-687,0" end="-458,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>55</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(44)</visible>
+			<animation effect="slide" start="-916,0" end="-687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>55</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(55)</visible>
+			<animation effect="slide" start="0,0" end="229,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Videos Anti-clockwise*************************** -->
+		<control>
+			<description>home BM Videos</description>
+			<type>button</type>
+			<id>66</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(66)</visible>
+			<animation effect="slide" start="-229,0" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Videos</description>
+			<type>button</type>
+			<id>66</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(22)</visible>
+			<animation effect="slide" start="-458,0" end="-229,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>66</id>
+          <posX>996</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Video</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+         <visible>Control.HasFocus(33)</visible>
+			<animation effect="slide" start="-687,0" end="-458,0" time="400" reversible="false">visible</animation>
+			 <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Videos</description>
+			<type>button</type>
+			<id>66</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(44)</visible>
+			<animation effect="slide" start="-916,0" end="-687,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Videos</description>
+			<type>button</type>
+			<id>66</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(55)</visible>
+			<animation effect="slide" start="-1145,0" end="-916,0" time="400" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Plugins, from submenu ***** -->
+		<control>
+          <type>multiimage</type>
+          <id>222</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Plugin</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(222)</visible>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>222</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(333)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>222</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(444)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>222</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(555)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Plugins</description>
+			<type>button</type>
+			<id>222</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my radio1.png</textureFocus>
+			<textureNoFocus>hover_my radio1.png</textureNoFocus>
+			<hyperlink>1</hyperlink>
+			<label>605</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>6</onleft>
+			<onright>3</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(666)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Videos, from submenu ***** -->
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>333</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(666)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>333</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(555)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>333</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(444)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>333</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Video</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(333)</visible>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Video</description>
+			<type>button</type>
+			<id>333</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my videos1.png</textureFocus>
+			<textureNoFocus>hover_my videos1.png</textureNoFocus>
+			<hyperlink>501</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>2</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>2</onleft>
+			<onright>4</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(222)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Pictures, from submenu ***** -->
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>444</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(666)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>444</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(555)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>444</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Pictures</imagepath>
+          <timeperimage>400</timeperimage>
+          <fadetime>300</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(444)</visible>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>444</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(333)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Pictures</description>
+			<type>button</type>
+			<id>444</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my pictures1.png</textureFocus>
+			<textureNoFocus>hover_my pictures1.png</textureNoFocus>
+			<label>2</label>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>1</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>3</onleft>
+			<onright>5</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(222)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** Music, from submenu ***** -->
+    <control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>555</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(666)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+          <type>multiimage</type>
+          <id>555</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>Music</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>20</fadetime>
+          <loop>yes</loop>
+          <randomize>false</randomize>
+          <visible>Control.HasFocus(555)</visible>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>555</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(444)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>555</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<onleft>4</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(333)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM Music</description>
+			<type>button</type>
+			<id>555</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my music1.png</textureFocus>
+			<textureNoFocus>hover_my music1.png</textureNoFocus>
+			<hyperlink>6</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>3</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>4</onleft>
+			<onright>6</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(222)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+
+<!-- ***** TV, from submenu ***** -->
+       <control>
+          <type>multiimage</type>
+          <id>666</id>
+          <posX>538</posX>
+		  <posY>260</posY>
+		  <width>192</width>
+		  <height>320</height>
+          <imagepath>TV</imagepath>
+          <timeperimage>100</timeperimage>
+          <fadetime>10</fadetime>
+          <loop>yes</loop>
+          <randomize>true</randomize>
+          <visible>Control.HasFocus(666)</visible>
+		  <animation effect="zoom" start="100,100" end="110,110" center="0,0" time="500" reversible="false">visible</animation>
+        </control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>666</id>
+			<posX>767</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(555)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>666</id>
+			<posX>996</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(444)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>666</id>
+			<posX>80</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(333)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>home BM TV</description>
+			<type>button</type>
+			<id>666</id>
+			<posX>309</posX>
+			<posY>260</posY>
+			<width>192</width>
+			<height>320</height>
+			<textureFocus>hover_my tv1.png</textureFocus>
+			<textureNoFocus>hover_my tv1.png</textureNoFocus>
+			<hyperlink>30</hyperlink>
+			<hover>-</hover>
+			<hoverX>502</hoverX>
+			<hoverY>360</hoverY>
+			<hoverWidth>272</hoverWidth>
+			<hoverHeight>306</hoverHeight>
+			<label>665</label>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<onleft>5</onleft>
+			<onright>2</onright>
+			<onup>210</onup>
+			<ondown>66</ondown>
+			<visible>Control.HasFocus(222)</visible>
+			<animation effect="zoom" start="80,80" end="100,100" center="0,0" time="500" reversible="false">visible</animation>
+		</control>
+
+<!-- Sub controls ********************************** -->
+		<control>
+			<description>Video submenu 1</description>
+			<type>button</type>
+			<id>601</id>
+			<posX>457</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_onlinevideo.png</textureFocus>
+			<textureNoFocus>sub_onlinevideo.png</textureNoFocus>
+			<visible>Control.HasFocus(3)|Control.HasFocus(33)|Control.HasFocus(333)|Control.HasFocus(601)|Control.HasFocus(602)|Control.HasFocus(612)</visible>
+			<label>Online Videos</label>
+			<hyperlink>4755</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>40</textXOff>
+			<onup>333</onup>
+			<ondown>601</ondown>
+			<onleft>601</onleft>
+			<onright>602</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Video submenu 2</description>
+			<type>button</type>
+			<id>602</id>
+			<posX>575</posX>
+			<posY>603</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_tvseries.png</textureFocus>
+			<textureNoFocus>sub_tvseries.png</textureNoFocus>
+			<visible>Control.HasFocus(3)|Control.HasFocus(33)|Control.HasFocus(333)|Control.HasFocus(601)|Control.HasFocus(602)|Control.HasFocus(612)</visible>
+			<label>TV Series</label>
+			<hyperlink>9811</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>333</onup>
+			<ondown>602</ondown>
+			<onleft>601</onleft>
+			<onright>612</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Video submenu 3</description>
+			<type>button</type>
+			<id>612</id>
+			<posX>690</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_moving.png</textureFocus>
+			<textureNoFocus>sub_moving.png</textureNoFocus>
+			<visible>Control.HasFocus(3)|Control.HasFocus(33)|Control.HasFocus(333)|Control.HasFocus(601)|Control.HasFocus(602)|Control.HasFocus(612)</visible>
+			<label>Moving Pictures</label>
+			<hyperlink>96742</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>333</onup>
+			<ondown>612</ondown>
+			<onleft>602</onleft>
+			<onright>612</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV submenu 1</description>
+			<type>button</type>
+			<id>603</id>
+			<posX>457</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_schedule.png</textureFocus>
+			<textureNoFocus>sub_schedule.png</textureNoFocus>
+			<visible>Control.HasFocus(6)|Control.HasFocus(66)|Control.HasFocus(666)|Control.HasFocus(603)|Control.HasFocus(604)|Control.HasFocus(605)</visible>
+			<label>603</label>
+			<hyperlink>601</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>20</textXOff>
+			<onup>666</onup>
+			<ondown>603</ondown>
+			<onleft>603</onleft>
+			<onright>604</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV submenu 2</description>
+			<type>button</type>
+			<id>604</id>
+			<posX>575</posX>
+			<posY>603</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_rec.png</textureFocus>
+			<textureNoFocus>sub_rec.png</textureNoFocus>
+			<visible>Control.HasFocus(6)|Control.HasFocus(66)|Control.HasFocus(666)|Control.HasFocus(603)|Control.HasFocus(604)|Control.HasFocus(605)</visible>
+			<label>604</label>
+			<hyperlink>603</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>666</onup>
+			<ondown>604</ondown>
+			<onleft>603</onleft>
+			<onright>605</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>TV submenu 3</description>
+			<type>button</type>
+			<id>605</id>
+			<posX>690</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_tvguide.png</textureFocus>
+			<textureNoFocus>sub_tvguide.png</textureNoFocus>
+			<visible>Control.HasFocus(6)|Control.HasFocus(66)|Control.HasFocus(666)|Control.HasFocus(603)|Control.HasFocus(604)|Control.HasFocus(605)</visible>
+			<label>600</label>
+			<hyperlink>600</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>666</onup>
+			<ondown>605</ondown>
+			<onleft>604</onleft>
+			<onright>605</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Music submenu 1</description>
+			<type>button</type>
+			<id>606</id>
+			<posX>457</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>subleft_focus_lastfm.png</textureFocus>
+			<textureNoFocus>subleft_focus_lastfm.png</textureNoFocus>
+			<visible>Control.HasFocus(5)|Control.HasFocus(55)|Control.HasFocus(555)|Control.HasFocus(606)|Control.HasFocus(607)|Control.HasFocus(611)</visible>
+			<label>34000</label>
+			<hyperlink>7890</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>555</onup>
+			<ondown>606</ondown>
+			<onleft>606</onleft>
+			<onright>607</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Music submenu 2</description>
+			<type>button</type>
+			<id>607</id>
+			<posX>575</posX>
+			<posY>603</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>subright_focus_playlist.png</textureFocus>
+			<textureNoFocus>subright_focus_playlist.png</textureNoFocus>
+			<visible>Control.HasFocus(5)|Control.HasFocus(55)|Control.HasFocus(555)|Control.HasFocus(606)|Control.HasFocus(607)|Control.HasFocus(611)</visible>
+			<label>4555</label>
+			<hyperlink>500</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>555</onup>
+			<ondown>607</ondown>
+			<onleft>606</onleft>
+			<onright>611</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Music submenu 3</description>
+			<type>button</type>
+			<id>611</id>
+			<posX>690</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>submiddle_focus_radio.png</textureFocus>
+			<textureNoFocus>submiddle_focus_radio.png</textureNoFocus>
+			<visible>Control.HasFocus(5)|Control.HasFocus(55)|Control.HasFocus(555)|Control.HasFocus(606)|Control.HasFocus(607)|Control.HasFocus(611)</visible>
+			<label>665</label>
+			<hyperlink>30</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>555</onup>
+			<ondown>611</ondown>
+			<onleft>607</onleft>
+			<onright>611</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Other submenu 1</description>
+			<type>button</type>
+			<id>608</id>
+			<posX>457</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_settings.png</textureFocus>
+			<textureNoFocus>sub_settings.png</textureNoFocus>
+			<visible>Control.HasFocus(2)|Control.HasFocus(22)|Control.HasFocus(222)|Control.HasFocus(608)|Control.HasFocus(609)|Control.HasFocus(610)</visible>
+			<label>Settings</label>
+			<hyperlink>4</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>222</onup>
+			<ondown>608</ondown>
+			<onleft>608</onleft>
+			<onright>609</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Other submenu 2</description>
+			<type>button</type>
+			<id>609</id>
+			<posX>575</posX>
+			<posY>603</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_weather.png</textureFocus>
+			<textureNoFocus>sub_weather.png</textureNoFocus>
+			<visible>Control.HasFocus(2)|Control.HasFocus(22)|Control.HasFocus(222)|Control.HasFocus(608)|Control.HasFocus(609)|Control.HasFocus(610)</visible>
+			<label>8</label>
+			<hyperlink>2600</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>222</onup>
+			<ondown>609</ondown>
+			<onleft>608</onleft>
+			<onright>610</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		<control>
+			<description>Other submenu 3</description>
+			<type>button</type>
+			<id>610</id>
+			<posX>690</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+			<textalign>center</textalign>
+			<textureFocus>sub_browser.png</textureFocus>
+			<textureNoFocus>sub_browser.png</textureNoFocus>
+			<visible>Control.HasFocus(2)|Control.HasFocus(22)|Control.HasFocus(222)|Control.HasFocus(608)|Control.HasFocus(609)|Control.HasFocus(610)</visible>
+			<label>Wordclock</label>
+			<hyperlink>8888</hyperlink>
+			<font>font14</font>
+			<textcolor>00ffffff</textcolor>
+			<textcolorNoFocus>00ffffff</textcolorNoFocus>
+			<textYOff>1</textYOff>
+			<textXOff>30</textXOff>
+			<onup>222</onup>
+			<ondown>610</ondown>
+			<onleft>609</onleft>
+			<onright>610</onright>
+			<animation effect="slide" start="0,0" end="0,-40" time="800"  tween="elastic" easing="out" reversible="false">focus</animation>
+            <animation effect="slide" start="0,-40" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">unfocus</animation>
+			<animation effect="slide" start="0,20" end="0,0" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,30" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+			<animation effect="fade" time="400">WindowOpen</animation>
+			<animation effect="fade" time="400">WindowClose</animation>
+		</control>
+		 <control>
+            <description>Sub nothing</description>
+            <type>image</type>
+            <id>800</id>
+            <posX>690</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+            <texture>Sub_nothing.png</texture>
+            <visible>Control.HasFocus(4)|Control.HasFocus(44)|Control.HasFocus(444)</visible>
+            <animation effect="slide" start="0,20" end="0,10" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,40" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+        </control>
+         <control>
+            <description>Sub nothing</description>
+            <type>image</type>
+            <id>801</id>
+            <posX>575</posX>
+			<posY>603</posY>
+			<width>123</width>
+			<height>126</height>
+            <texture>Sub_nothing.png</texture>
+            <visible>Control.HasFocus(4)|Control.HasFocus(44)|Control.HasFocus(444)</visible>
+            <animation effect="slide" start="0,20" end="0,10" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,40" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+        </control>
+         <control>
+            <description>Sub nothing</description>
+            <type>image</type>
+            <id>802</id>
+            <posX>457</posX>
+			<posY>610</posY>
+			<width>123</width>
+			<height>126</height>
+            <texture>Sub_nothing.png</texture>
+            <visible>Control.HasFocus(4)|Control.HasFocus(44)|Control.HasFocus(444)</visible>
+            <animation effect="slide" start="0,20" end="0,10" time="800"  tween="elastic" easing="out" reversible="false">visible</animation>
+			<animation effect="slide" start="0,0" end="0,40" time="400"  tween="elastic" easing="out" reversible="false">hidden</animation>
+        </control>
+		 <control>
+            <description>Sub Image Left</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>467</posX>
+            <posY>659</posY>
+            <texture>LeftSub.png</texture>
+        </control>
+         <control>
+            <description>Sub Image Mid</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>586</posX>
+            <posY>653</posY>
+            <texture>MidSub.png</texture>
+        </control>
+         <control>
+            <description>Sub Image Right</description>
+            <type>image</type>
+            <id>1</id>
+            <posX>699</posX>
+            <posY>659</posY>
+            <texture>RightSub.png</texture>
+        </control>
+<import>common.submenuespin.xml</import>
+<import>common.rss.xml</import>
+	</controls>
+</window>

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background.png</texture>
+    </control>
+     <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>0</posY>
+      <texture>Layer_top.png</texture>
+     <animation effect="slide" start="0,0" end="0,-50" time="400" reversible="false">WindowOpen</animation>
+     <animation effect="slide" start="0,-50" end="0,0" time="400" reversible="false">WindowClose</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>445</posY>
+      <texture>Layer_bottom.png</texture>
+      <animation effect="slide" start="0,0" end="0,50" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,50" end="0,0" time="400" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Header Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>601</posX>
+      <posY>590</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+      <animation effect="slide" start="0,0" end="0,20" time="400" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,20" end="0,0" time="400" reversible="false">WindowClose</animation>
+    </control>
+  </controls>
+</window>

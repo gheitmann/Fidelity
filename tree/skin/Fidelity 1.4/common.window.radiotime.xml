@@ -1,0 +1,108 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>370</posX>
+      <posY>105</posY>
+      <width>580</width>
+      <height>412</height>
+      <texture flipY="true" diffuse="Thumb_Mask.png" mask="Listviewmask.png">#selectedthumb</texture>
+      <colordiffuse>60ffffff</colordiffuse>
+      <keepaspectratio>no</keepaspectratio>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <visible>[facadeview.list|facadeview.playlist|facadeview.album]</visible>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>facadeview.filmstrip</visible>
+	  <animation effect="slide" start="0,0" end="0,50" time="400" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="slide" start="0,50" end="0,0" time="400" reversible="false">visible</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="slide" start="0,0" end="0,-50" time="400" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="slide" start="0,-50" end="0,0" time="400" reversible="false">visible</animation>
+    </control>
+	<control>
+      <id>1</id>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <visible>![facadeview.list|window.isvisible(25652)|window.isvisible(25653)]</visible>
+      <posX>281</posX>
+      <posY>162</posY>
+      <width>711</width>
+      <font>font14</font>
+      <textcolor>90ffffff</textcolor>
+      <align>CENTER</align>
+      <label>#selecteditem</label>
+      <animation effect="Fade" time="250">WindowOpen</animation>
+      <animation effect="Fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>640</posX>
+      <posY>695</posY>
+      <label>#itemcount #itemtype</label>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <font>font11</font>
+	  <visible>![window.isvisible(25652)|window.isvisible(25653)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Header Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>601</posX>
+      <posY>590</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="20,20" end="100,100" tween="elastic" easing="out" time="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

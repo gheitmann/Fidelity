@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>2012</id>
+    <defaultcontrol>3</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <controls>
+        <control>
+            <id>0</id>
+            <type>image</type>
+            <colordiffuse>60ffffff</colordiffuse>
+            <width>1280</width>
+            <height>720</height>
+            <texture>black.png</texture>
+        </control>
+        <control>
+            <id>0</id>
+            <type>image</type>
+            <posX>250</posX>
+            <posY>80</posY>
+            <width>800</width>
+            <height>536</height>
+            <texture>context_background.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>5</id>
+            <description>GFX-Heading "menu" text label</description>
+            <type>label</type>
+            <posX>2291</posX>
+            <posY>110</posY>
+            <width>426</width>
+            <font>font14</font>
+            <textcolor>ff000000</textcolor>
+            <label>924</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>4</id>
+            <description>Heading text label</description>
+            <type>label</type>
+            <posX>2448</posX>
+            <posY>110</posY>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <label>181</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+        <control>
+            <id>3</id>
+            <description>options listcontrol</description>
+            <type>listcontrol</type>
+            <onleft>2</onleft>
+            <onright>2</onright>
+            <posX>323</posX>
+            <posY>200</posY>
+            <width>650</width>
+            <height>305</height>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+            <textXOff>88</textXOff>
+            <PinIconXOff>60</PinIconXOff>
+            <PinIconYOff>10</PinIconYOff>
+            <PinIconWidth>40</PinIconWidth>
+            <PinIconHeight>25</PinIconHeight>
+            <spinCanFocus>no</spinCanFocus>
+            <spinWidth>174</spinWidth>
+            <spinHeight>44</spinHeight>
+            <spinPosX>2077</spinPosX>
+            <spinPosY>462</spinPosY>
+            <spinColor>ffffffff</spinColor>
+            <textureUp>Windowbutton4.png</textureUp>
+            <textureDown>Windowbutton3.png</textureDown>
+            <textureUpFocus>Windowbutton4_focus.png</textureUpFocus>
+            <textureDownFocus>Windowbutton3_focus.png</textureDownFocus>
+            <keepaspectratio>yes</keepaspectratio>
+            <itemHeight>34</itemHeight>
+            <itemWidth>53</itemWidth>
+            <IconXOff>17</IconXOff>
+            <IconYOff>3</IconYOff>
+        </control>
+        <control>
+            <id>2</id>
+            <description>Exit button</description>
+            <type>button</type>
+            <onleft>3</onleft>
+            <onright>3</onright>
+            <onup>3</onup>
+            <ondown>3</ondown>
+            <posX>618</posX>
+            <posY>490</posY>
+            <width>44</width>
+            <height>45</height>
+            <textureFocus>dialogue_shutdown_focus.png</textureFocus>
+            <textureNoFocus>dialogue_shutdown_nofocus.png</textureNoFocus>
+            <label>-</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <animation effect="Fade" time="250">WindowClose</animation>
+        </control>
+    </controls>
+</window>

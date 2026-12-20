@@ -1,0 +1,165 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+     <!--<control>
+      <id>500</id>
+      <type>image</type>
+      <posX>70</posX>
+      <posY>71</posY>
+      <width>1150</width>
+      <height>1700</height>
+      <texture>#selectedthumb</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>98ffffff</colordiffuse>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+    </control>-->
+       <!--<control>
+      <id>500</id>
+      <type>image</type>
+      <posX>0</posX>
+      <posY>0</posY>
+      <width>1280</width>
+      <height>1700</height>
+      <texture>#selectedthumb</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>50ffffff</colordiffuse>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <visible>[facadeview.filmstrip|facadeview.coverflow]</visible>
+      <animation effect="fade" time="450" reversible="false">visible</animation>
+    </control>-->
+    <!--<control>
+      <description>Listviewthumblayer</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>Listviewlayer.png</texture>
+      <visible>[facadeview.list|facadeview.album]</visible>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>-->
+     <control>
+      <description>BGLayerVideofilmstripthumb</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_thumb.png</texture>
+      <visible>control.hasthumb(500)+facadeview.filmstrip|facadeview.coverflow</visible>
+    </control>
+     <control>
+      <description>BGLayerB</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_black.png</texture>
+      <visible>control.hasthumb(500)+facadeview.filmstrip|facadeview.coverflow</visible>
+    </control>
+     <control>
+      <description>BGLayerW</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_w.png</texture>
+      <visible>!control.hasthumb(500)+facadeview.filmstrip|facadeview.coverflow</visible>
+    </control>
+    <control>
+      <description>BGLayerB</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_black.png</texture>
+      <visible>facadeview.list</visible>
+    </control>
+   <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>[facadeview.filmstrip|facadeview.largeicons|facadeview.smallicons|facadeview.coverflow]</visible>
+     <animation effect="slide" start="0,50" end="0,0" time="800" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>[facadeview.list|facadeview.album]</visible>
+     <animation effect="slide" start="0,-20" end="0,0" time="400" reversible="false">visible</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>[facadeview.largeicons|facadeview.smallicons]</visible>
+      <animation effect="slide" start="0,0" end="0,50" time="800" reversible="true">visible</animation>
+	  <!--animation effect="slide" start="0,0" end="0,50" time="800" reversible="false">WindowOpen</animation-->
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>[facadeview.list|facadeview.album|facadeview.filmstrip|facadeview.coverflow]</visible>
+      <animation effect="slide" start="0,50" end="0,0" time="800" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>Header Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>601</posX>
+      <posY>590</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+      <animation effect="zoom" start="20,20" end="100,100" tween="elastic" easing="out" time="600">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>640</posX>
+      <posY>695</posY>
+      <label>#itemcount #itemtype</label>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <font>font11</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+    <control>
+      <description>Selected item Label</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>288</posX>
+      <posY>145</posY>
+      <width>711</width>
+      <label>#selecteditem</label>
+      <font>font14</font>
+      <align>center</align>
+      <textcolor>80ffffff</textcolor>
+      <visible>![facadeview.list|facadeview.album|window.isvisible(25)]</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

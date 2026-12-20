@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+  <control>
+	<description>RSS background</description>
+	<type>image</type>
+	<id>1</id>
+	<posX>0</posX>
+	<posY>738</posY>
+	<width>1280</width>
+	<height>30</height>
+	<texture>rss_bg.png</texture>
+	<visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+	<animation effect="slide" start="0,100" end="0,0" tween="quadratic" easing="in" time="400" delay="100">WindowOpen</animation>
+	<animation effect="slide" end="0,100" tween="quadratic" easing="in" time="400" delay="150">WindowClose</animation>
+</control>
+  <control>
+    <description>RSS Items</description>
+    <type>fadelabel</type>
+    <id>1</id>
+    <posX>45</posX>
+    <posY>689</posY>
+    <width>1190</width>
+    <font>font10</font>
+    <textcolor>50ffffff</textcolor>
+    <label>#infoservice.feed.titles</label>
+    <visible>plugin.isenabled(InfoService)+string.equals(#infoservice.feed.enabled, true)</visible>
+</control>
+     <control>
+    <description>Weather image</description>
+    <type>image</type>
+    <id>0</id>
+    <posX>32</posX>
+    <posY>80</posY>
+    <width>64</width>
+    <height>64</height>
+    <texture>weather/128/#infoservice.weather.today.img.big.filenamewithext</texture>
+    <visible>plugin.isenabled(InfoService)</visible>
+  </control>
+  <!--<control>
+      <description>Location</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>30</posX>
+      <posY>65</posY>
+      <width>100</width>
+      <font>font8</font>
+      <label>#infoservice.weather.location</label>
+      <visible>plugin.isenabled(InfoService)</visible>
+    </control>-->
+ <control>
+     <description>Condition</description>
+     <type>textbox</type>
+     <id>0</id>
+     <posX>105</posX>
+     <posY>90</posY>
+     <width>100</width>
+     <font>font10</font>
+     <label>#infoservice.weather.today.condition</label>
+     <visible>plugin.isenabled(InfoService)</visible>
+ </control>
+   <control>
+     <description>Temperature</description>
+     <type>label</type>
+     <id>0</id>
+     <posX>105</posX>
+     <posY>70</posY>
+     <width>100</width>
+     <font>font10</font>
+     <label>#infoservice.weather.today.temp</label>
+     <visible>plugin.isenabled(InfoService)</visible>
+  </control>
+    <!-- ********************************   Weather on BasicHome  *************************************** -->
+    <control>
+      <description>Overlay for Weather image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>0</posX>
+      <posY>585</posY>
+      <width>1400</width>
+      <height>90</height>
+      <texture>-</texture>
+      <colordiffuse>90ffffff</colordiffuse>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+    </control>
+    <control>
+      <description>Weather image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>45</posX>
+      <posY>590</posY>
+      <width>64</width>
+      <height>64</height>
+      <texture>Weather/128/#infoservice.weather.forecast2.day.img.small.filenamewithext</texture>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Location</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>115</posX>
+      <posY>590</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast2.weekday</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>115</posX>
+      <posY>615</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast2.mintemp - #infoservice.weather.forecast2.maxtemp</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Condition</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>115</posX>
+      <posY>640</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast2.day.condition</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Weather image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>375</posX>
+      <posY>590</posY>
+      <width>64</width>
+      <height>64</height>
+      <texture>Weather/128/#infoservice.weather.forecast3.day.img.small.filenamewithext</texture>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Location</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>445</posX>
+      <posY>590</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast3.weekday</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>445</posX>
+      <posY>615</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast3.mintemp - #infoservice.weather.forecast3.maxtemp</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Condition</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>445</posX>
+      <posY>640</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast3.day.condition</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Weather image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>705</posX>
+      <posY>590</posY>
+      <width>64</width>
+      <height>64</height>
+      <texture>Weather/128/#infoservice.weather.forecast4.day.img.small.filenamewithext</texture>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Location</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>775</posX>
+      <posY>590</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast4.weekday</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>775</posX>
+      <posY>615</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast4.mintemp - #infoservice.weather.forecast4.maxtemp</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Condition</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>775</posX>
+      <posY>640</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast4.day.condition</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Weather image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>1035</posX>
+      <posY>590</posY>
+      <width>64</width>
+      <height>64</height>
+      <texture>Weather/128/#infoservice.weather.forecast5.day.img.small.filenamewithext</texture>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Location</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1105</posX>
+      <posY>590</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast5.weekday</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Temperature</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>1105</posX>
+      <posY>615</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast5.mintemp - #infoservice.weather.forecast5.maxtemp</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+    <control>
+      <description>Condition</description>
+      <type>fadelabel</type>
+      <id>1</id>
+      <posX>1105</posX>
+      <posY>640</posY>
+      <width>260</width>
+      <font>font11</font>
+      <label>#infoservice.weather.forecast5.day.condition</label>
+      <visible>plugin.isenabled(InfoService)+control.HasFocus(609)</visible>
+      <animation effect="slide" start="0,-50" end="0,-125" time="500" reversible="false">visible</animation>
+      <animation effect="slide" start="0,-125" end="0,-50" time="500" reversible="false">hidden</animation>
+      <animation effect="fade" time="600" reversible="false">visible</animation>
+      <animation effect="fade" time="600" reversible="false">hidden</animation>
+    </control>
+  </controls>
+</window>

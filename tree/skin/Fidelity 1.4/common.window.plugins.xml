@@ -1,0 +1,110 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <animation effect="slide" start="0,-50" end="0,-200" time="500" reversible="false">WindowOpen</animation>
+      <animation effect="slide" start="0,-200" end="0,-50" time="500" reversible="false">WindowClose</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+       <animation effect="slide" start="0,50" end="0,200" time="500" reversible="false">WindowOpen</animation>
+       <animation effect="slide" start="0,200" end="0,50" time="500" reversible="false">WindowClose</animation>
+    </control>
+    <control>
+      <description>Header Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>601</posX>
+      <posY>590</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="20,20" end="100,100" tween="elastic" easing="out" time="600">WindowOpen</animation>
+    </control>
+    <control>
+      <description>Number of Files Label</description>
+      <type>label</type>
+      <id>1</id>
+      <posX>640</posX>
+      <posY>695</posY>
+      <label>#itemcount #itemtype</label>
+      <align>center</align>
+      <textcolor>White</textcolor>
+      <font>font11</font>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+   <control>
+      <description>Clock</description>
+      <type>image</type>
+      <id>0</id>
+      <posX>615</posX>
+      <posY>20</posY>
+      <width>50</width>
+      <height>50</height>
+      <texture>clock.png</texture>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>615</posX>
+      <posY>20</posY>
+      <width>50</width>
+      <height>50</height>
+      <texture>clock_handle_minute.png</texture>
+      <animation effect="rotate" clockhandle="hour" time="500" condition="true" loop="true" >Conditional</animation>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>615</posX>
+      <posY>20</posY>
+      <width>50</width>
+      <height>50</height>
+      <texture>clock_handle_second.png</texture>
+      <animation effect="rotate" clockhandle="second" time="500" condition="true" loop="true" >Conditional</animation>
+      <visible>yes</visible>
+    </control>
+    <control>
+      <type>image</type>
+      <id>0</id>
+      <posX>615</posX>
+      <posY>20</posY>
+      <width>50</width>
+      <height>50</height>
+      <texture>clock_handle_hour.png</texture>
+      <animation effect="rotate" clockhandle="minute" time="500" condition="true" loop="true" >Conditional</animation>
+      <visible>yes</visible>
+    </control>
+   <control>
+      <description>Time</description>
+      <type>label</type>
+      <id>0</id>
+      <posX>680</posX>
+      <posY>30</posY>
+      <label>#time</label>
+      <align>left</align>
+      <font>font14</font>
+      <textcolor>ffffffff</textcolor>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+    </control>
+  </controls>
+</window>

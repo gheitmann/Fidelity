@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>group element</description>
+      <type>group</type>
+      <visible>!Control.HasFocus(50)</visible>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="slide" time="250" start="-300,0" tween="quadratic" easing="in" >WindowOpen</animation>
+      <animation effect="slide" time="250" end="-300,0" tween="quadratic" easing="in" >WindowClose</animation>
+      <control>
+        <description>composite control consisting of a list control and a thumbnail panel</description>
+        <type>facadeview</type>
+        <id>50</id>
+        <control>
+         <description>default listcontrol</description>
+         <type>listcontrol</type>
+         <id>50</id>
+         <posX>272</posX>
+         <posY>165</posY>
+         <width>755</width>
+         <height>400</height>
+         <onleft>3</onleft>
+         <onright>3</onright>
+         <scrollOffset>2</scrollOffset>
+         <unfocusedAlpha>99</unfocusedAlpha>
+         <dimColor>ffffffff</dimColor>
+         <spinCanFocus>no</spinCanFocus>
+        </control>
+        <control>
+          <description>album view listcontrol</description>
+          <type>listcontrol</type>
+          <subtype>album</subtype>
+          <id>50</id>
+          <posX>272</posX>
+          <posY>165</posY>
+          <width>755</width>
+          <height>480</height>
+          <textXOff2>746</textXOff2>
+          <textYOff2>35</textYOff2>
+          <itemWidth>50</itemWidth>
+          <itemHeight>50</itemHeight>
+          <IconXOff>12</IconXOff>
+          <IconYOff>9</IconYOff>
+          <spaceBetweenItems>10</spaceBetweenItems>
+          <textureHeight>72</textureHeight>
+          <scrollOffset>1</scrollOffset>
+          <onleft>3</onleft>
+          <onright>3</onright>
+          <onup>3</onup>
+          <ondown>3</ondown>
+          <unfocusedAlpha>99</unfocusedAlpha>
+          <spinCanFocus>no</spinCanFocus>
+        </control>
+         <control>
+          <description>Thumbnail Panel</description>
+          <type>thumbnailpanel</type>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <posX>80</posX>
+          <posY>190</posY>
+          <width>1280</width>
+          <height>448</height>
+          <scrollOffset>0</scrollOffset>
+          <onleft>3</onleft>
+          <onright>3</onright>
+          <textureWidthBig>155</textureWidthBig>
+          <textureHeightBig>155</textureHeightBig>
+          <itemWidthBig>191</itemWidthBig>
+          <itemHeightBig>175</itemHeightBig>
+          <itemWidth>145</itemWidth>
+    	  <itemHeight>135</itemHeight>
+          <thumbWidthBig>155</thumbWidthBig>
+          <thumbHeightBig>155</thumbHeightBig>
+          <thumbPosXBig>0</thumbPosXBig>
+          <thumbPosYBig>0</thumbPosYBig>
+          <thumbWidth>110</thumbWidth>
+          <thumbHeight>110</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <thumbZoom>no</thumbZoom>
+          <enableFocusZoom>no</enableFocusZoom>
+          <zoomXPixels>30</zoomXPixels>
+          <zoomYPixels>30</zoomYPixels>
+          <hideUnfocusTexture>yes</hideUnfocusTexture>
+          <renderFocusText>no</renderFocusText>
+          <renderUnfocusText>no</renderUnfocusText>
+          <showFrame>true</showFrame>
+		  <textureMask>Picturethumbmask.png</textureMask>
+		  <frameNoFocus>Picturethumbframe.png</frameNoFocus>
+		  <frameFocus>Picturethumbframe.png</frameFocus>
+		  <keepaspectratio>yes</keepaspectratio>
+		  <font>font10</font>
+          <spinCanFocus>no</spinCanFocus>
+          <dimColor>ffffffff</dimColor>
+        </control>
+        <control>
+          <description>Filmstrip view</description>
+          <type>filmstrip</type>
+          <colordiffuse>90ffffff</colordiffuse>
+          <dimColor>90ffffff</dimColor>
+          <id>50</id>
+          <scrollOffset>2</scrollOffset>
+          <posX>25</posX>
+          <posY>255</posY>
+          <width>1300</width>
+          <height>720</height>
+          <onup>3</onup>
+          <onleft>3</onleft>
+          <thumbWidth>220</thumbWidth>
+          <thumbHeight>175</thumbHeight>
+          <thumbPosX>0</thumbPosX>
+          <thumbPosY>0</thumbPosY>
+          <itemWidth>255</itemWidth>
+          <itemHeight>231</itemHeight>
+          <textureWidth>220</textureWidth>
+          <textureHeight>176</textureHeight>
+          <imageFolder>Vinylthumbframe.png</imageFolder>
+          <imageFolderFocus>Vinylthumbframe.png</imageFolderFocus>
+          <frame>Vinylthumbframe.png</frame>
+          <frameFocus>Vinylthumbframe.png</frameFocus>
+          <textureMask>Vinylthumbmask.png</textureMask>
+          <thumbs mask="Vinylthumbmask.png"></thumbs>
+          <background>emtpy.png</background>
+          <InfoImage flipY="true" diffuse="Thumb_Mask.png">
+          </InfoImage>
+          <showFrame>yes</showFrame>
+          <showFolder>no</showFolder>
+          <showBackGround>no</showBackGround>
+          <showInfoImage>no</showInfoImage>
+          <keepaspectratio>no</keepaspectratio>
+          <thumbAnimation effect="zoom" start="100,100" end="130,130" time="250">focus</thumbAnimation>
+          <thumbAnimation effect="zoom" start="130,130" end="100,100" time="250">unfocus</thumbAnimation>
+        </control>
+        <control>
+          <description>playlist listcontrol</description>
+          <type>playlistcontrol</type>
+          <id>50</id>
+          <posX>272</posX>
+          <posY>141</posY>
+          <width>755</width>
+          <height>480</height>
+          <onleft>3</onleft>
+          <onright>3</onright>
+          <scrollOffset>2</scrollOffset>
+          <itemWidth>32</itemWidth>
+          <itemHeight>32</itemHeight>
+          <IconXOff>12</IconXOff>
+          <IconYOff>4</IconYOff>
+          <spinCanFocus>no</spinCanFocus>
+        </control>
+      </control>
+    </control>
+  </controls>
+</window>

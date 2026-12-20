@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+    <id>25652</id>
+    <defaultcontrol>155</defaultcontrol>
+    <allowoverlay>no</allowoverlay>
+    <define>#header.image:radio_logo.png</define>
+    <controls>
+        <import>common.backgroundcolour.xml</import>
+        <import>common.window.radiotime.xml</import>
+        <import>common.time.xml</import>
+        <control>
+            <id>112</id>
+            <description>album art image</description>
+            <type>image</type>
+            <posX>492</posX>
+            <posY>135</posY>
+            <width>295</width>
+            <height>295</height>
+            <texture>#RadioTime.Play.Image</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <keepaspectratio>yes</keepaspectratio>
+            <centered>yes</centered>
+            <zoom>no</zoom>
+        </control>
+        <control>
+            <id>0</id>
+            <description>nowplaying background</description>
+            <type>image</type>
+            <posX>492</posX>
+            <posY>135</posY>
+            <width>295</width>
+            <height>295</height>
+            <texture>Picturethumbframe.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Progress Background</description>
+            <type>image</type>
+            <posX>445</posX>
+            <posY>440</posY>
+            <width>390</width>
+            <height>21</height>
+            <texture>progress_back.png</texture>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>118</id>
+            <description>track progress</description>
+            <type>progress</type>
+            <visible>player.hasmedia</visible>
+            <posX>445</posX>
+            <posY>448</posY>
+            <width>390</width>
+            <height>16</height>
+            <texturebg>-</texturebg>
+            <lefttexture>osd_progress_left_big.png</lefttexture>
+            <righttexture>osd_progress_right_big.png</righttexture>
+            <midtexture>osd_progress_mid_big.png</midtexture>
+            <label>#percentage</label>
+            <animation>WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>track progress label</description>
+            <type>label</type>
+            <visible>player.hasmedia</visible>
+            <posX>431</posX>
+            <posY>437</posY>
+            <font>font14</font>
+            <textcolor>80ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#currentplaytime</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>track duration label</description>
+            <type>label</type>
+            <visible>player.hasmedia</visible>
+            <posX>852</posX>
+            <posY>437</posY>
+            <font>font14</font>
+            <textcolor>80ffffff</textcolor>
+            <align>LEFT</align>
+            <label>#duration</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Station label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>163</posY>
+            <width>350</width>
+            <height>21</height>
+            <font>font13</font>
+            <textcolor>90ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#RadioTime.Play.Station</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Description label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>198</posY>
+            <width>350</width>
+            <height>21</height>
+            <font>font13</font>
+            <textcolor>90ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#RadioTime.Play.Description</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Location label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>235</posY>
+            <width>350</width>
+            <height>21</height>
+            <font>font13</font>
+            <textcolor>90ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#RadioTime.Play.Location</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Album label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>286</posY>
+            <width>350</width>
+            <font>font14</font>
+            <textcolor>ffffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#Play.Current.Album</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <shadowAngle>45</shadowAngle>
+            <shadowDistance>7</shadowDistance>
+            <shadowColor>ff000000</shadowColor>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Artist label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>327</posY>
+            <width>350</width>
+            <height>25</height>
+            <font>font16</font>
+            <align>RIGHT</align>
+            <label>#Play.Current.Artist</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <shadowAngle>45</shadowAngle>
+            <shadowDistance>7</shadowDistance>
+            <shadowColor>ff000000</shadowColor>
+        </control>
+        <control>
+            <id>0</id>
+            <description>Title label</description>
+            <type>fadelabel</type>
+            <posX>435</posX>
+            <posY>370</posY>
+            <width>350</width>
+            <height>25</height>
+            <font>font16</font>
+            <align>RIGHT</align>
+            <label>#Play.Current.Title</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <shadowAngle>45</shadowAngle>
+            <shadowDistance>7</shadowDistance>
+            <shadowColor>ff000000</shadowColor>
+        </control>
+        <control>
+            <id>28</id>
+            <description>Similar Stations</description>
+            <type>fadelabel</type>
+            <posX>848</posX>
+            <posY>165</posY>
+            <width>300</width>
+            <font>font12</font>
+            <textcolor>90ffffff</textcolor>
+            <label>#RadioTime.Translation.SimilarStations.Label</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>155</id>
+            <description>list similar</description>
+            <type>listcontrol</type>
+            <onleft>166</onleft>
+            <onright>155</onright>
+            <onup>155</onup>
+            <ondown>166</ondown>
+            <posX>800</posX>
+            <posY>195</posY>
+            <width>398</width>
+            <height>250</height>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <textXOff>7</textXOff>
+            <IconXOff>1</IconXOff>
+            <spinColor>-</spinColor>
+            <image>-</image>
+            <textureUp>-</textureUp>
+            <textureNoFocus>-</textureNoFocus>
+            <textureDown>-</textureDown>
+            <textureUpFocus>-</textureUpFocus>
+            <textureDownFocus>-</textureDownFocus>
+            <textureFocus>list_sub_focus_arrow.png</textureFocus>
+            <textcolor>White</textcolor>
+        </control>
+        <control>
+            <id>29</id>
+            <description>Genres</description>
+            <type>fadelabel</type>
+            <posX>430</posX>
+            <posY>485</posY>
+            <width>300</width>
+            <font>font12</font>
+            <textcolor>90ffffff</textcolor>
+            <align>RIGHT</align>
+            <label>#RadioTime.Translation.Genres.Label</label>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+        </control>
+        <control>
+            <id>166</id>
+            <description>list genres</description>
+            <type>listcontrol</type>
+            <onleft>166</onleft>
+            <onright>155</onright>
+            <onup>155</onup>
+            <ondown>166</ondown>
+            <posX>445</posX>
+            <posY>475</posY>
+            <width>390</width>
+            <height>150</height>
+            <animation effect="Fade" time="250">WindowOpen</animation>
+            <textXOff>7</textXOff>
+            <IconXOff>1</IconXOff>
+            <spinColor>-</spinColor>
+            <image>-</image>
+            <textureUp>-</textureUp>
+            <textureDown>-</textureDown>
+            <textureUpFocus>-</textureUpFocus>
+            <textureDownFocus>-</textureDownFocus>
+            <textureFocus>list_sub_focus_arrow_small.png</textureFocus>
+            <textureNoFocus>-</textureNoFocus>
+        </control>
+    </controls>
+</window>

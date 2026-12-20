@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <controls>
+    <control>
+      <description>BG</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>background2.png</texture>
+    </control>
+    <control>
+		<description>WeatherBG</description>
+		<type>image</type>
+		<id>1</id>
+		<width>1366</width>
+		<height>768</height>
+		<texture>weather\backgrounds\28.jpg</texture>
+		<colordiffuse>White:#35</colordiffuse>
+	</control>
+     <control>
+      <id>500</id>
+      <type>image</type>
+      <posX>70</posX>
+      <posY>71</posY>
+      <width>1130</width>
+      <height>712</height>
+      <texture>#selectedthumb</texture>
+      <keepaspectratio>no</keepaspectratio>
+      <colordiffuse>98ffffff</colordiffuse>
+      <filtered>yes</filtered>
+      <centered>yes</centered>
+      <visible>[facadeview.list|facadeview.playlist|facadeview.album]</visible>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>Listviewthumblayer</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>Listviewlayer.png</texture>
+       <visible>[facadeview.list|facadeview.playlist|facadeview.album]</visible>
+      <animation effect="fade" time="250" reversible="false">visible</animation>
+    </control>
+     <control>
+      <description>BGLayerW</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_w.png</texture>
+      <visible>facadeview.filmstrip</visible>
+    </control>
+    <control>
+      <description>BGLayerB</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>720</height>
+      <texture>backgroundlayer_black.png</texture>
+       <visible>[facadeview.list]</visible>
+    </control>
+     <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>facadeview.filmstrip</visible>
+     <animation effect="slide" start="0,0" end="0,50" time="400" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>LayerTop</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>225</height>
+      <posX>0</posX>
+      <posY>-50</posY>
+      <texture>Layer_top.png</texture>
+      <visible>!facadeview.filmstrip</visible>
+     <animation effect="slide" start="0,50" end="0,0" time="400" reversible="false">visible</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>facadeview.filmstrip</visible>
+      <animation effect="slide" start="0,0" end="0,-50" time="400" reversible="false">visible</animation>
+    </control>
+     <control>
+      <description>LayerBottom</description>
+      <type>image</type>
+      <id>1</id>
+      <width>1280</width>
+      <height>275</height>
+      <posX>0</posX>
+      <posY>495</posY>
+      <texture>Layer_bottom.png</texture>
+      <visible>!facadeview.filmstrip</visible>
+      <animation effect="slide" start="0,-50" end="0,0" time="400" reversible="false">visible</animation>
+    </control>
+    <control>
+      <description>Header Image</description>
+      <type>image</type>
+      <id>1</id>
+      <posX>601</posX>
+      <posY>590</posY>
+      <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+      <animation effect="fade" time="250">WindowOpen</animation>
+      <animation effect="fade" time="250">WindowClose</animation>
+      <animation effect="zoom" start="20,20" end="100,100" tween="elastic" easing="out" time="600">WindowOpen</animation>
+    </control>
+  </controls>
+</window>

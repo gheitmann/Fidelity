@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>500</id>
+  <defaultcontrol>2</defaultcontrol>
+  <allowoverlay>[facadeview.list|facadeview.album|facadeview.filmstrip|facadeview.largeicons|facadeview.smallicons|facadeview.playlist]</allowoverlay>
+  <define>#header.label:136</define>
+  <define>#header.image:music_logo.png</define>
+  <define>#header.hover:</define>
+  <controls>
+  <import>common.backgroundcolour.xml</import>
+    <import>common.window.xml</import>
+    <import>common.time.xml</import>
+    <control>
+      <type>actiongroup</type>
+      <description>action menu</description>
+      <defaultcontrol>2</defaultcontrol>
+      <onexit>50</onexit>
+      <buttonX>0</buttonX>
+      <buttonY>0</buttonY>
+      <buttonwidth>106</buttonwidth>
+      <buttonheight>720</buttonheight>
+      <textureFocus>-</textureFocus>
+      <textureNoFocus>-</textureNoFocus>
+      <width>568</width>
+      <height>900</height>
+      <dimColor>00ffffff</dimColor>
+      <control>
+        <type>image</type>
+        <posX>425</posX>
+        <posY>57</posY>
+        <width>429</width>
+        <height>606</height>
+        <texture>Backslide.png</texture>
+        <colorDiffuse>fffffffff</colorDiffuse>
+        <visible>!Control.HasFocus(50)</visible>
+        <animation effect="zoom" start="10,10" end="100,100"  time="400"
+        reversible="false">visible</animation>
+       <animation effect="zoom" start="100,100" end="1000,1000"  time="400"
+        reversible="false">hidden</animation>
+      </control>
+      <control>
+        <description>group element</description>
+        <type>group</type>
+        <animation effect="zoom" start="10,10" end="100,100"  time="400"
+        reversible="false">visible</animation>
+       <animation effect="zoom" start="100,100" end="1000,1000"  time="400"
+        reversible="false">hidden</animation>
+          <posX>470</posX>
+          <posY>185</posY>
+          <layout>StackLayout</layout>
+          <textalign>center</textalign>
+          <visible>!Control.HasFocus(50)</visible>
+          <control>
+            <description>View-As button</description>
+            <type>button</type>
+            <id>2</id>
+            <label>100</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>29</onup>
+            <ondown>20</ondown>
+          </control>
+          <control>
+            <description>Shuffle button</description>
+            <type>button</type>
+            <id>20</id>
+            <label>191</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>2</onup>
+            <ondown>30</ondown>
+          </control>
+          <control>
+            <description>Repeat on/off button</description>
+            <type>togglebutton</type>
+            <id>30</id>
+            <label>486</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>20</onup>
+            <ondown>10</ondown>
+          </control>
+          <control>
+            <description>My Playlists</description>
+            <type>button</type>
+            <id>10</id>
+            <label>983</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>30</onup>
+            <ondown>21</ondown>
+          </control>
+          <control>
+            <description>Save button</description>
+            <type>button</type>
+            <id>21</id>
+            <label>190</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>10</onup>
+            <ondown>22</ondown>
+          </control>
+          <control>
+            <description>Clear button</description>
+            <type>button</type>
+            <id>22</id>
+            <label>192</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>21</onup>
+            <ondown>26</ondown>
+          </control>
+          <!--       <control>
+        <description>Play button</description>
+        <type>button</type>
+        <id>23</id>
+        <label>208</label>
+        <onright>50</onright>
+        <visible>false</visible>
+      </control> -->
+          <control>
+            <description>Now playing</description>
+            <type>button</type>
+            <id>26</id>
+            <label>4540</label>
+            <hyperlink>510</hyperlink>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>22</onup>
+            <ondown>28</ondown>
+            <!-- <ondown>99</ondown> -->
+          </control>
+          <control>
+            <description>scrobble mode button</description>
+            <type>button</type>
+            <id>28</id>
+            <label>33001</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>26</onup>
+            <ondown>27</ondown>
+            <visible>plugin.isenabled(Audioscrobbler)</visible>
+          </control>
+          <control>
+            <description>scrobble on/off button</description>
+            <type>togglebutton</type>
+            <id>27</id>
+            <label>33000</label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>28</onup>
+            <ondown>29</ondown>
+            <visible>plugin.isenabled(Audioscrobbler)</visible>
+          </control>
+          <control>
+            <description>scrobble user button</description>
+            <type>button</type>
+            <id>29</id>
+            <label>Scrobbler: </label>
+			<onleft>50</onleft>
+            <onright>50</onright>
+            <onup>27</onup>
+            <ondown>2</ondown>
+            <visible>plugin.isenabled(Audioscrobbler)</visible>
+          </control>
+      </control>
+    </control>
+    <import>common.facade.music.xml</import>
+  </controls>
+</window>

@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+	<id>9813</id>
+	<defaultcontrol>50</defaultcontrol>
+	<allowoverlay>yes</allowoverlay>
+	<define>#header.label:136</define>
+	<define>#header.image:videos_logo.png</define>
+	<controls>		
+		<import>TVSeries.Dummy.xml</import>
+	    
+		<control>
+			<description>BG</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1280</width>
+			<height>720</height>
+			<texture>background2.png</texture>
+		</control>
+		
+		<control>
+			<description>Listviewthumblayer</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1280</width>
+			<height>720</height>
+			<texture>Listviewlayer.png</texture>			
+			<animation effect="fade" time="250" reversible="false">visible</animation>
+		</control>		
+		<control>
+			<description>BGLayerB</description>
+			<type>image</type>
+			<id>1</id>
+			<width>1280</width>
+			<height>720</height>
+			<texture>backgroundlayer_black.png</texture>			
+		</control>		
+		<control>
+			<description>LayerTop</description>
+			<type>image</type>
+			<width>1280</width>
+			<height>225</height>
+			<posX>0</posX>
+			<posY>-50</posY>
+			<texture>Layer_top.png</texture>
+			<animation effect="slide" start="0,-20" end="0,0" time="400" reversible="false">visible</animation>
+		</control>		
+		<control>
+			<description>LayerBottom</description>
+			<type>image</type>
+			<width>1280</width>
+			<height>275</height>
+			<posX>0</posX>
+			<posY>495</posY>
+			<texture>Layer_bottom.png</texture>			
+			<animation effect="slide" start="0,20" end="0,0" time="400" reversible="false">visible</animation>
+		</control>
+		<control>
+			<description>Header Image</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>601</posX>
+			<posY>590</posY>
+			<texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+		<import>common.time.xml</import>
+		
+		<control>
+			<description>Series Name</description>
+			<type>fadelabel</type>
+			<id>1</id>
+			<posX>288</posX>
+			<posY>162</posY>
+			<width>711</width>
+			<font>font14</font>
+			<align>center</align>
+			<textcolor>50ffffff</textcolor>
+			<label>#TVSeries.Episode.SeriesName</label>		  
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>		
+		<control>
+			<description>Selected Episode Rating</description>
+			<type>image</type>
+			<id>1</id>
+			<posX>550</posX>
+			<posY>122</posY>
+			<width>180</width>
+			<height>18</height>
+			<align>left</align>
+			<texture>#TVSeries.Episode.TenStarRatingPath</texture>		 
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<animation effect="fade" time="450">visible</animation>
+			<animation effect="fade" time="450">hidden</animation>
+		</control>		
+			
+        <control>
+            <description>Big Episode Thumb</description>
+            <type>image</type>
+            <id>67</id>
+            <posX>55</posX>
+            <posY>254</posY>            
+            <width>354</width>
+			<height>200</height>
+            <keepaspectratio>yes</keepaspectratio>
+            <zoom>yes</zoom>            
+            <visible>facadeview.playlist|facadeview.filmstrip</visible>
+			<texture flipY="true" diffuse="diffusemirrorwide.png">#selectedthumb</texture>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+        </control>
+		
+		<control>
+		  <type>actiongroup</type>
+		  <description>action menu</description>
+		  <defaultcontrol>2</defaultcontrol>
+		  <onexit>50</onexit>
+		  <buttonX>0</buttonX>
+		  <buttonY>0</buttonY>
+		  <buttonwidth>106</buttonwidth>
+		  <buttonheight>720</buttonheight>
+		  <textureFocus>-</textureFocus>
+		  <textureNoFocus>-</textureNoFocus>
+		  <width>568</width>
+		  <height>900</height>
+		  <dimColor>00ffffff</dimColor>
+		  <control>
+			<type>image</type>
+			<posX>425</posX>
+			<posY>57</posY>
+			<width>429</width>
+			<height>606</height>
+			<texture>Backslide.png</texture>
+			<colorDiffuse>fffffffff</colorDiffuse>
+			<visible>!Control.HasFocus(50)</visible>
+			<animation effect="zoom" start="10,10" end="100,100"  time="400" reversible="false">visible</animation>
+			<animation effect="zoom" start="100,100" end="1000,1000"  time="400" reversible="false">hidden</animation>
+		  </control>
+		  <control>
+			  <description>group element</description>
+			  <type>group</type>
+			  <animation effect="zoom" start="10,10" end="100,100"  time="400" reversible="false">visible</animation>
+			  <animation effect="zoom" start="100,100" end="1000,1000" time="400" reversible="false">hidden</animation>
+			  <posX>470</posX>
+			  <posY>185</posY>
+			  <layout>StackLayout</layout>
+			  <textalign>center</textalign>
+			  <visible>!Control.HasFocus(50)</visible>
+			  <control>
+				<description>Switch View</description>
+				<type>button</type>
+				<id>2</id>            
+				<onright>50</onright>
+				<onup>9</onup>
+				<onleft>50</onleft>				
+				<ondown>20</ondown>
+			  </control>
+			  <control>
+				<description>Shuffle button</description>
+				<type>button</type>
+				<id>20</id>
+				<label>191</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>2</onup>
+				<ondown>30</ondown>
+			  </control>
+			  <control>
+				<description>Repeat on/off button</description>
+				<type>togglebutton</type>
+				<id>30</id>
+				<label>486</label>
+				<onright>50</onright>
+				<onleft>50</onleft>
+				<onup>20</onup>
+				<ondown>40</ondown>
+			  </control>
+			  <control>
+				<description>AutoPlay on/off button</description>
+				<type>togglebutton</type>
+				<id>40</id>
+			    <onleft>50</onleft>		
+				<onright>50</onright>
+				<onup>30</onup>
+				<ondown>21</ondown>
+			  </control>
+			  <control>
+				<description>Save button</description>
+				<type>button</type>
+				<id>21</id>
+				<label>190</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>40</onup>
+				<ondown>22</ondown>
+			  </control>
+			  <control>
+				<description>Clear button</description>
+				<type>button</type>
+				<id>22</id>
+				<label>192</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>21</onup>
+				<ondown>23</ondown>
+			  </control>
+			  <control>
+				<description>Play button</description>
+				<type>button</type>
+				<id>23</id>
+				<label>208</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>22</onup>
+				<ondown>24</ondown>
+			  </control>
+			  <control>
+				<description>Next button</description>
+				<type>button</type>
+				<id>24</id>
+				<label>209</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>23</onup>
+				<ondown>25</ondown>
+			  </control>	
+			  <control>
+				<description>Previous button</description>
+				<type>button</type>
+				<id>25</id>
+				<label>210</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<onup>24</onup>
+				<ondown>9</ondown>
+			  </control>
+			  <control>
+				<description>My Playlists</description>
+				<type>button</type>
+				<id>9</id>
+				<label>983</label>
+				<onleft>50</onleft>
+				<onright>50</onright>
+				<ondown>2</ondown>
+				<onup>25</onup>				
+			  </control>     
+		  </control>
+		</control>			
+				
+		<control>
+            <description>group element</description>
+            <type>group</type>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+			<control>
+				<type>facadeview</type>
+				<id>50</id>				
+				<control>
+					<description>List Layout</description>
+					<type>listcontrol</type>
+					<id>50</id>				
+				</control>				
+				<control>
+				  <description>playlist listcontrol</description>
+				  <type>playlistcontrol</type>
+				  <id>50</id>
+				  <height>400</height>
+				  <posY>190</posY>
+				  <onleft>2</onleft>
+				  <onright>2</onright>
+				  <itemWidth>32</itemWidth>
+				  <itemHeight>32</itemHeight>
+				  <IconXOff>12</IconXOff>
+				  <IconYOff>4</IconYOff>
+				  <scrollOffset>2</scrollOffset>
+				</control>
+			</control> 
+		</control>		
+				
+		<control>
+			<description>Episode Count</description>
+			<type>label</type>
+			<label>#TVSeries.Playlist.Count #TVSeries.Translation.Episodes.Label</label>
+			<id>0</id>
+			<posX>640</posX>
+			<posY>695</posY>
+			<align>center</align>
+			<textcolor>White</textcolor>
+			<font>font11</font>
+			<animation effect="fade" time="250">WindowOpen</animation>
+			<animation effect="fade" time="250">WindowClose</animation>
+		</control>
+		
+	</controls>
+</window>
