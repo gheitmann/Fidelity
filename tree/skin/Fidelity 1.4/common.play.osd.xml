@@ -166,7 +166,7 @@
         <textureFocus>osd_video_focus.png</textureFocus>
         <textureNoFocus>osd_video_nofocus.png</textureNoFocus>
         <label>-</label>
-        <font>-</font>
+        <font>font12</font>
         <onleft>998</onleft>
         <onright>218</onright>
         <onup>220</onup>
@@ -185,7 +185,7 @@
       <textureFocus>osd_subtitles_focus.png</textureFocus>
       <textureNoFocus>osd_subtitles_nofocus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>220</onleft>
       <onright>997</onright>
       <onup>218</onup>
@@ -290,7 +290,7 @@
       <textureFocus>osd_back_focus.png</textureFocus>
       <textureNoFocus>osd_back_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>212</onleft>
       <onright>216</onright>
       <onup>213</onup>
@@ -312,7 +312,7 @@
       <textureFocus>osd_rewind_focus.png</textureFocus>
       <textureNoFocus>osd_rewind_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>214</onleft>
       <onright>213</onright>
       <onup>218</onup>
@@ -332,7 +332,7 @@
       <textureFocus>osd_stop_focus.png</textureFocus>
       <textureNoFocus>osd_stop_nofocus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>216</onleft>
       <onright>213</onright>
       <onup>211</onup>
@@ -354,7 +354,7 @@
       <textureFocus>osd_fastforward_focus.png</textureFocus>
       <textureNoFocus>osd_fastforward_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>213</onleft>
       <onright>211</onright>
       <onup>219</onup>
@@ -376,7 +376,7 @@
       <textureFocus>osd_next_focus.png</textureFocus>
       <textureNoFocus>osd_next_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>218</onleft>
       <onright>219</onright>
       <onup>210</onup>
@@ -398,7 +398,7 @@
       <textureFocus>osd_mute_focus.png</textureFocus>
       <textureNoFocus>osd_mute_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>213</onleft>
       <onright>212</onright>
       <onup>214</onup>
@@ -420,7 +420,7 @@
       <textureFocus>-</textureFocus>
       <textureNoFocus>osd_settings_bookmark_focus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>213</onleft>
       <onright>218</onright>
       <onup>215</onup>

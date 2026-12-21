@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>2013</id>
   <defaultcontrol>10</defaultcontrol>
@@ -113,7 +113,7 @@
       <textureFocus>osd_play_focus.png</textureFocus>
       <textureNoFocus>osd_play_nofocus.png</textureNoFocus>
       <label>-</label>
-      <font>-</font>
+      <font>font12</font>
       <onleft>15</onleft>
       <onright>13</onright>
       <onup>10</onup>

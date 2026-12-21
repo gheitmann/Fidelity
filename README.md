@@ -9,10 +9,10 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Fidelity-1.4.1.0-MP139.mpe1`, 15,322,271 bytes, 1,062 files |
+| Package | `Fidelity-1.4.1.2-MP139.mpe1`, 15,322,233 bytes, 1,062 files |
 | Skin folder | `Fidelity 1.4` (original name kept) |
 | Extension GUID | `b6500acd-94a0-477f-b36c-f1c37a888824` |
-| SHA-256 | `4897491aa7bc82a584495e473a31a513b3a1582cbf81a95302ff2425e35f1811` |
+| SHA-256 | `31ed15b73ca3b21710c9e252160c10d8713e6a0f3cd73e1e6c97c4ede3b996cd` |
 | Static audit | 210 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 48 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Fidelity 1.4 using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Fidelity 1.4`); Basic Home renders five-icon menu (Pictures, Music, TV selected, Settings, Videos), analog + digital clock, date and TV caption; no missing textures |
 
@@ -31,9 +31,11 @@ window skins.
 - Legacy `<type>togglebutton</type>` controls mapped to `<type>button</type>`
   (unknown control in 1.39; caused NullReferenceException errors).
 
+- 1.4.1.2: legacy `progress1` mapped to `progress` and empty font aliases mapped to `font12`; duplicate image control IDs in `common.backgroundcolour.xml`/`common.window.lastfm.xml` set to 0 (removes `MyMusicPlayingNow.xml` GUIImage→GUILabelControl log errors).
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Fidelity-1.4.1.0-MP139.mpe1`, then select **Fidelity 1.4** in the skin settings.
+`Fidelity-1.4.1.2-MP139.mpe1`, then select **Fidelity 1.4** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.

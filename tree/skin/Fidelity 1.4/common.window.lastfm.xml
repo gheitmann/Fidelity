@@ -1,10 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <controls>
      <control>
       <description>LayerTop</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1280</width>
       <height>225</height>
       <posX>0</posX>
@@ -16,7 +16,7 @@
     <control>
       <description>LayerTop</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1280</width>
       <height>225</height>
       <posX>0</posX>
@@ -28,7 +28,7 @@
      <control>
       <description>LayerBottom</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1280</width>
       <height>275</height>
       <posX>0</posX>
@@ -40,7 +40,7 @@
      <control>
       <description>LayerBottom</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <width>1280</width>
       <height>275</height>
       <posX>0</posX>
@@ -65,7 +65,7 @@
      <control>
       <description>Header Image</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>601</posX>
       <posY>590</posY>
       <texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>

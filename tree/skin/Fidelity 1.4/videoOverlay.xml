@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <window>
   <id>3000</id>
   <defaultcontrol>2</defaultcontrol>
@@ -17,7 +17,7 @@
   </control>
   <control>
     <description>progress bar1</description>
-    <type>progress1</type>
+    <type>progress</type>
     <id>0</id>
     <posX>45</posX>
     <posY>631</posY>
