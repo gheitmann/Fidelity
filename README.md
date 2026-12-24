@@ -9,10 +9,10 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Fidelity-1.4.1.2-MP139.mpe1`, 15,322,233 bytes, 1,062 files |
+| Package | `Fidelity-1.4.1.3-MP139.mpe1`, 30,867,169 bytes, 1,663 files |
 | Skin folder | `Fidelity 1.4` (original name kept) |
 | Extension GUID | `b6500acd-94a0-477f-b36c-f1c37a888824` |
-| SHA-256 | `31ed15b73ca3b21710c9e252160c10d8713e6a0f3cd73e1e6c97c4ede3b996cd` |
+| SHA-256 | `3338cd2728ef118f6d96e5358ac4dd57bae285460d57d37e514bc88353dd420f` |
 | Static audit | 210 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 48 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Fidelity 1.4 using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Fidelity 1.4`); Basic Home renders five-icon menu (Pictures, Music, TV selected, Settings, Videos), analog + digital clock, date and TV caption; no missing textures |
 
@@ -33,9 +33,11 @@ window skins.
 
 - 1.4.1.2: legacy `progress1` mapped to `progress` and empty font aliases mapped to `font12`; duplicate image control IDs in `common.backgroundcolour.xml`/`common.window.lastfm.xml` set to 0 (removes `MyMusicPlayingNow.xml` GUIImage→GUILabelControl log errors).
 
+- 1.4.1.3: plugin layouts and media are now owned by the skin package. 601 missing files copied unchanged from the plugin packages (Trakt, VeraControl, MyPipes, Frustration, ClickfinderProgramGuide, MyFilms, MySports, ...), plus two invisible compatibility stub layouts in `movingpictures.xml` and `TVSeries.xml`; existing skin files kept. Validated in the x64/x86 portable clients: 56/56 plugin windows open, 0 skin errors.
+
 ## Install
 
 MediaPortal Configuration -> Extensions -> **File -> Install package** ->
-`Fidelity-1.4.1.2-MP139.mpe1`, then select **Fidelity 1.4** in the skin settings.
+`Fidelity-1.4.1.3-MP139.mpe1`, then select **Fidelity 1.4** in the skin settings.
 
 Origin and licence: see `NOTICE.md`.
