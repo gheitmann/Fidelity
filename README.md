@@ -59,3 +59,9 @@ Package 1.4.1.5 rebuilt with the replaced layout member(s) (tree/skin/Fidelity 1
 WorldPlaces 2.1.22 no longer installs skin files; the skin owns its WorldPlaces layouts. `tree/skin/Fidelity 1.4/WorldPlaces.xml` now carry WorldPlaces 2.1.22 layouts from the plugin repository Skins/Fidelity 1.4: status label id 8, list facade view, map image id 51 (#WorldPlaces.LocationItemMapImage), zoom button id 5 (#WorldPlaces.TranslationZoomMap), overlay #WorldPlaces.OverlayImage/#WorldPlaces.OverlayFooter.
 
 Package 1.4.1.6 rebuilt with the replaced layout member(s); bytes otherwise identical to the previous package. P4 sweep in both portable clients: WorldPlaces window 7981 opens on all 21 selectable skins x64 and x86, 0 missing controls, 0 skin errors (logs/sweep-wp-fix-x64.log, logs/sweep-wp-fix-x86.log).
+
+## WebBrowser layout compatibility (1.4.1.7)
+
+WebBrowser.xml now carries the invisible compatibility stub buttons the WebBrowser plugin (window 16002, shipped by the Avalon and Mustayaluca packages) binds via [SkinControl]: 2 btnBack, 3 btnForward, 4 btnRefresh, 5 btnStop, 6 btnHome, 8 btnUrl (type button, 1x1 at -10,-10, visible no); the placeholder layout only had a background image. no design changes; the complete WebBrowser layout other maintained skins carry uses the same six button controls.
+
+Package 1.4.1.7 rebuilt with the replaced layout member (`WebBrowser.xml`); bytes otherwise identical to the previous package. P4 sweep after standalone install into both portable clients: WebBrowser window 16002 opens on all 3 skins x64 and x86, 0 missing controls, 0 skin errors (logs/sweep-webbrowser-x64.log, logs/sweep-webbrowser-x86.log).
