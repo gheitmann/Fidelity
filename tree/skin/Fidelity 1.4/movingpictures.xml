@@ -85,7 +85,7 @@
             <animation delay="200" effect="Fade" end="0" start="100" time="200">Hidden</animation>
         </control>
         <control>
-            <id>0</id>
+            <id>50</id>
             <description>LayerBlack</description>
             <type>image</type>
             <colordiffuse>aaffffff</colordiffuse>

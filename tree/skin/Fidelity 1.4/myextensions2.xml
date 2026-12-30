@@ -11,7 +11,7 @@
   <controls>
     <control>
       <description>BACKGROUND</description>
-      <id>0</id>
+      <id>50</id>
       <type>image</type>
       <posX>0</posX>
       <posY>0</posY>

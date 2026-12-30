@@ -50,7 +50,7 @@
 		<control>
 			<description>BGLayerVideofilmstripthumb</description>
 			<type>image</type>
-			<id>0</id>
+			<id>50</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_thumb.png</texture>
