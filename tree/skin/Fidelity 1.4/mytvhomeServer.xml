@@ -213,7 +213,7 @@
 	<control>
 		<description>TV background</description>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>444</posX>
 		<posY>130</posY>
 		<width>392</width>
@@ -282,7 +282,7 @@
     <control>
       <description>Seperator</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>320</posX>
       <posY>456</posY>
       <width>657</width>
@@ -312,7 +312,7 @@
     <control>
       <description>Playing Channel</description>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>760</posX>
       <posY>356</posY>
       <width>55</width>
@@ -341,7 +341,7 @@
     <control>
       <description>Play info label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>467</posX>
       <posY>359</posY>
       <width>200</width>
@@ -356,7 +356,7 @@
     <control>
       <description>Play info label</description>
       <type>fadelabel</type>
-      <id>1</id>
+      <id>0</id>
       <posX>965</posX>
       <posY>442</posY>
       <width>266</width>

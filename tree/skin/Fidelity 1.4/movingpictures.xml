@@ -97,7 +97,7 @@
             <animation effect="Slide" end="0,-50" reversible="FALSE" start="0,0" time="400">Visible</animation>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>BG</description>
             <type>image</type>
             <colordiffuse>aaffffff</colordiffuse>
@@ -108,7 +108,7 @@
         </control>
         <import>common.backgroundcolour.xml</import>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>BGLayerVideofilmstripthumb</description>
             <type>image</type>
             <visible>control.hasthumb(500)+[facadeview.filmstrip|facadeview.coverflow]</visible>
@@ -117,7 +117,7 @@
             <texture>backgroundlayer_thumb.png</texture>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>BGLayerB</description>
             <type>image</type>
             <visible>control.hasthumb(500)+[facadeview.filmstrip|facadeview.coverflow]</visible>
@@ -126,7 +126,7 @@
             <texture>backgroundlayer_black.png</texture>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>BGLayerW</description>
             <type>image</type>
             <visible>!control.hasthumb(500)+[facadeview.filmstrip|facadeview.coverflow]</visible>
@@ -135,7 +135,7 @@
             <texture>backgroundlayer_w.png</texture>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>BGLayerB</description>
             <type>image</type>
             <visible>facadeview.list</visible>
@@ -439,7 +439,7 @@
             <texture>watched.png</texture>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>image</type>
             <visible>facadeview.list+Control.IsVisible(50)+[!control.hasthumb(500)+!control.isvisible(51)]</visible>
             <posX>79</posX>
@@ -467,7 +467,7 @@
             <animation effect="Fade" time="450">Hidden</animation>
         </control>
         <control>
-            <id>1</id>
+            <id>0</id>
             <type>image</type>
             <visible>facadeview.list+Control.IsVisible(50)+!control.isvisible(51)</visible>
             <posX>74</posX>
@@ -523,7 +523,7 @@
                 <textureNoFocus/>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <description>Selected item Label</description>
                 <type>fadelabel</type>
                 <visible>facadeview.list</visible>
@@ -538,7 +538,7 @@
                 <animation effect="Fade" time="250">WindowClose</animation>
             </control>
             <control>
-                <id>1</id>
+                <id>0</id>
                 <type>imagelist</type>
                 <visible>facadeview.list</visible>
                 <posX>497</posX>
@@ -846,7 +846,7 @@
             </subitems>
         </control>
         <control>
-            <id>16</id>
+            <id>0</id>
             <description>Parental Controls Lock Indicator</description>
             <type>image</type>
             <visible>Control.IsVisible(16)+!control.isvisible(51)</visible>
@@ -857,7 +857,7 @@
             <texture>Lock.png</texture>
         </control>
         <control>
-            <id>16</id>
+            <id>0</id>
             <description>Current Category</description>
             <type>label</type>
             <visible>[Control.IsVisible(50)|Control.IsVisible(51)]+!Control.IsVisible(17)+!control.isvisible(51)</visible>
@@ -869,7 +869,7 @@
             <label>#MovingPictures.CurrentNode.name</label>
         </control>
         <control>
-            <id>16</id>
+            <id>0</id>
             <description>Current Category / Filter</description>
             <type>label</type>
             <visible>[Control.IsVisible(50)|Control.IsVisible(51)]+Control.IsVisible(17)+!control.isvisible(51)</visible>
@@ -897,7 +897,7 @@
         <import>movingpictures.mediainfo.xml</import>
         <import>movingpictures.hiddenmenu.xml</import>
         <control>
-            <id>1</id>
+            <id>0</id>
             <description>Header Image</description>
             <type>image</type>
             <posX>601</posX>

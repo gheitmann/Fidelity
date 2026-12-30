@@ -25,7 +25,7 @@
       <posY>97</posY>
       <width>1269</width>
       <height>598</height>
-      <texture>panel_tv.png</texture>
+      
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="250">WindowClose</animation>
     </control>
@@ -77,7 +77,7 @@
       <width>360</width>
       <label>#MPEI.Translation.Description.Label</label>
       <textcolor>ff85cffe</textcolor>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <animation effect="fade" time="250">WindowOpen</animation>
       <animation effect="fade" time="100">WindowClose</animation>
       <visible>!string.equals(#MPE.Selection.Description,)</visible>
@@ -89,7 +89,7 @@
       <posY>220</posY>
       <width>373</width>
       <height>413</height>
-      <font>TitanLight12</font>
+      <font>font12</font>
       <textcolor>lightgray</textcolor>
       <label>#MPE.Selection.Description</label>
       <animation effect="fade" time="250">WindowOpen</animation>
@@ -112,19 +112,19 @@
         <id>1</id>
         <width>1280</width>
         <height>720</height>
-        <texture>semi_trans_back_hidden_menu.png</texture>
+        texturesemi_trans_back_hidden_menu.pngsemi_trans_back_hidden_menu.png
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="450">visible</animation>
         <animation effect="fade" time="400">hidden</animation>
       </control>
       <control>
         <type>image</type>
-        <id>1</id>
+        <id>0</id>
         <posX>0</posX>
         <posY>0</posY>
         <width>408</width>
         <height>716</height>
-        <texture>menu_bg.png</texture>
+        texturemenu_bg.pngmenu_bg.png
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="0">WindowClose</animation>
         <animation effect="slide" start="-150,0" time="100">visible</animation>
@@ -134,11 +134,11 @@
       <control>
         <description>Menu label</description>
         <type>label</type>
-        <id>1</id>
+        <id>0</id>
         <posX>77</posX>
         <posY>67</posY>
         <label>#header.label</label>
-        <font>fontB16</font>
+        <font>font16</font>
         <textcolor>393939</textcolor>
         <visible>!Control.HasFocus(50)+control.isvisible(50)</visible>
         <animation effect="fade" time="0">WindowClose</animation>

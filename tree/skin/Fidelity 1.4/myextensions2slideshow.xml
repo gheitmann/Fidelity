@@ -14,7 +14,7 @@
       <posY>0</posY>
       <width>1280</width>
       <height>720</height>
-      <texture>blue.png</texture>
+      textureblue.pngblue.png
     </control>
     <control>
       <id>0</id>
@@ -32,7 +32,7 @@
       <type>label</type>
       <posX>124</posX>
       <posY>68</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>
@@ -43,7 +43,7 @@
       <type>label</type>
       <posX>1066</posX>
       <posY>68</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>
@@ -54,7 +54,7 @@
       <type>label</type>
       <posX>800</posX>
       <posY>68</posY>
-      <font>TitanLight16</font>
+      <font>font16</font>
       <textcolor>ffffffff</textcolor>
       <align>LEFT</align>
       <label>-</label>

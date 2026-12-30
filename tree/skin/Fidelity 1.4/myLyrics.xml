@@ -245,7 +245,7 @@
 				<height>645</height>
 				<posX>465</posX>
 				<width>873</width>
-				<texture>bg_facade.png</texture>
+				texturebg_facade.pngbg_facade.png
 			</control>
 			<control>
 				<type>textbox</type>
@@ -362,7 +362,7 @@
 			<posY>56</posY>
 			<width>400</width>
 			<height>484</height>
-			<texture>nowplaying_background.png</texture>
+			texturenowplaying_background.pngnowplaying_background.png
 			<animation effect="fade" time="150">WindowOpen</animation>
 		</control> -->
 
@@ -401,7 +401,7 @@
 				<width>149</width>
 				<height>35</height>
 				<visible>player.paused</visible>
-				<texture>video_paused.png</texture>
+				texturevideo_paused.pngvideo_paused.png
 				<animation effect="fade" time="250">visiblechange</animation>
 			</control>
 			<control>
@@ -1229,7 +1229,7 @@
 			<posY>3</posY>
 			<width>418</width>
 			<height>714</height>
-			<texture>bg_left.png</texture>
+			texturebg_left.pngbg_left.png
 			<colorDiffuse>ffffffff</colorDiffuse>
 			<visible>![control.hasfocus(1956)|control.hasfocus(1957)|control.hasfocus(1958)|control.hasfocus(1959)]</visible>
 			<animation effect="fade" time="50">WindowClose</animation>
@@ -1265,7 +1265,7 @@
 				<posY>0</posY>
 				<width>418</width>
 				<height>720</height>
-				<texture>bg_left.png</texture>
+				texturebg_left.pngbg_left.png
 				<colorDiffuse>ffffffff</colorDiffuse>
 			</control>
 			<control>

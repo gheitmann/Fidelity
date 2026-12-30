@@ -85,7 +85,7 @@
      <control>
       <description>label SubtitleMenu</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1127</posX>
       <posY>580</posY>
       <label>Subtitle</label>
@@ -98,7 +98,7 @@
      <control>
       <description>label VideopostionMenu</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1127</posX>
       <posY>580</posY>
       <label>Videoposition</label>
@@ -111,7 +111,7 @@
       <control>
       <description>label MuteMenu</description>
       <type>label</type>
-      <id>1</id>
+      <id>0</id>
       <posX>1127</posX>
       <posY>580</posY>
       <label>Mute</label>
@@ -445,7 +445,7 @@
     <control>
       <description>Sub Menu Background (subtitles)</description>
       <type>image</type>
-      <id>302</id>
+      <id>0</id>
       <posX>782</posX>
       <posY>412</posY>
       <width>462</width>

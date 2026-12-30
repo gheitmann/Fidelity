@@ -25,7 +25,7 @@
       <posY>30</posY>
       <width>1280</width>
       <height>720</height>
-      <texture>general_overlay.png</texture>
+      texturegeneral_overlay.pnggeneral_overlay.png
     </control>
     <control>
       <description>Menu left</description>
@@ -83,7 +83,7 @@
       <posY>160</posY>
       <height>455</height>
       <width>1</width>
-      <texture>slider_vertical.png</texture>
+      textureslider_vertical.pngslider_vertical.png
       <colordiffuse>darkgray</colordiffuse>
     </control>
     <control>

@@ -72,7 +72,7 @@
 		<control>
 			<type>fadelabel</type>
 			<description>View + Selection</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>500</posX>
 			<posY>65</posY>
 			<width>750</width>
@@ -86,7 +86,7 @@
 		</control>
 			<control>
 				<type>label</type>
-				<id>1</id>
+				<id>0</id>
 				<posX>130</posX>
 				<posY>70</posY>
 				<label>924</label>
@@ -367,19 +367,19 @@
 	</control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>77</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>!Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
 	</control>
 	<control>
 		<type>imagelist</type>
-		<id>1</id>
+		<id>0</id>
 	    <posX>540</posX>
         <posY>122</posY>
         <width>302</width>
@@ -412,7 +412,7 @@
 	<control>
 		<description>DurationValue</description>
 		<type>label</type>
-		<id>2068</id>
+		<id>0</id>
 		<posX>138</posX>
 		<posY>171</posY>
 		<label>#myfilms.db.length.value #myfilms.db.length.unit</label>
@@ -424,12 +424,12 @@
 	</control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>106</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>!Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
@@ -619,7 +619,7 @@ Detailmenu for Description
 	<control>
 		<description>Description prompt (beschreibung)</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>170</posY>
 		<label>#myfilms.db.description.label:</label>
@@ -648,7 +648,7 @@ Detailmenu for Comments
 	<control>
 		<description>Comments prompt (Kommentar)</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>170</posY>
 		<label>#myfilms.db.comments.label:</label>
@@ -677,7 +677,7 @@ Detailmenu for Persons
 	<control>
 		<description>Persons  prompt (Kommentar)</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>170</posY>
 		<label>#myfilms.db.actors.label:</label>
@@ -705,7 +705,7 @@ Detailmenu for technical details
 -->
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>170</posY>
 		<label>#myfilms.db.videoformat.label:</label>
@@ -716,7 +716,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>170</posY>
 		<label>#myfilms.db.videoformat.value</label>
@@ -727,7 +727,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>200</posY>
 		<label>#myfilms.db.videobitrate.label:</label>
@@ -738,7 +738,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>200</posY>
 		<label>#myfilms.db.videobitrate.value kbit/sec.</label>
@@ -749,7 +749,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>230</posY>
 		<label>#myfilms.db.resolution.label:</label>
@@ -760,7 +760,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>230</posY>
 		<label>#myfilms.db.resolution.value</label>
@@ -771,7 +771,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>230</posY>
 		<label>#myfilms.db.calc.aspectratio.label:</label>
@@ -782,7 +782,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>230</posY>
 		<label>#myfilms.db.calc.aspectratio.value</label>
@@ -793,7 +793,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>260</posY>
 		<label>174</label>
@@ -805,7 +805,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>260</posY>
 		<label>#myfilms.db.framerate.value fps</label>
@@ -815,7 +815,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>260</posY>
 		<label>#myfilms.db.calc.imageformat.label:</label>
@@ -826,7 +826,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>260</posY>
 		<label>#myfilms.db.calc.imageformat.value</label>
@@ -837,18 +837,18 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>240</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>Control.HasFocus(10004)</visible>
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>300</posY>
 		<label>#myfilms.db.audioformat.label:</label>
@@ -859,7 +859,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>300</posY>
 		<label>#myfilms.db.audioformat.value</label>
@@ -869,7 +869,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>330</posY>
 		<label>#myfilms.db.audiobitrate.label:</label>
@@ -880,7 +880,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>330</posY>
 		<label>#myfilms.db.audiobitrate.value kbit/sec.</label>
@@ -890,18 +890,18 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>310</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>Control.HasFocus(10004)</visible>
   </control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>370</posY>
 		<label>#myfilms.db.number.label:</label>
@@ -912,7 +912,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>370</posY>
 		<label>No. #myfilms.db.number.value</label>
@@ -923,7 +923,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>370</posY>
 		<label>#myfilms.db.checked.label:</label>
@@ -934,7 +934,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>370</posY>
 		<label>#myfilms.db.checked.value</label>
@@ -945,7 +945,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>400</posY>
 		<label>#myfilms.db.date.label:</label>
@@ -956,7 +956,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>400</posY>
 		<label>#myfilms.db.date.value</label>
@@ -967,7 +967,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>400</posY>
 		<label>#myfilms.db.borrower.label:</label>
@@ -978,7 +978,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>400</posY>
 		<label>#myfilms.db.borrower.value</label>
@@ -989,7 +989,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>430</posY>
 		<label>#myfilms.db.mediatype.label: </label>
@@ -1000,7 +1000,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>430</posY>
 		<label>#myfilms.db.mediatype.value</label>
@@ -1011,7 +1011,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>430</posY>
 		<label>#myfilms.db.medialabel.label:</label>
@@ -1022,7 +1022,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>430</posY>
 		<label>#myfilms.db.medialabel.value</label>
@@ -1033,7 +1033,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>460</posY>
 		<label>#myfilms.db.size.label:</label>
@@ -1044,7 +1044,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>460</posY>
 		<label>#myfilms.db.size.value MB</label>
@@ -1055,7 +1055,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>900</posX>
 		<posY>460</posY>
 		<label>#myfilms.db.disks.label:</label>
@@ -1066,7 +1066,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1110</posX>
 		<posY>460</posY>
 		<label>#myfilms.db.disks.value</label>
@@ -1077,18 +1077,18 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>445</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>Control.HasFocus(10004)</visible>
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>510</posY>
 		<label>#myfilms.db.url.label:</label>
@@ -1099,7 +1099,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>510</posY>
 		<width>535</width>
@@ -1110,7 +1110,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>540</posY>
 		<label>#myfilms.user.source.label:</label>
@@ -1121,7 +1121,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>540</posY>
 		<label>#myfilms.user.source.value</label>
@@ -1132,7 +1132,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>label</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>570</posY>
 		<label>#myfilms.user.sourcetrailer.label (#myfilms.user.sourcetrailer.count):</label>
@@ -1143,7 +1143,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>730</posX>
 		<posY>570</posY>
 		<label>#myfilms.user.sourcetrailer.value</label>
@@ -1156,7 +1156,7 @@ Detailmenu for technical details
 <!-- Common Elements for Bottom -->
 
 	 <control>
-      <id>1</id>
+      <id>0</id>
       <type>image</type>
       <posX>79</posX>
       <posY>203</posY>
@@ -1184,7 +1184,7 @@ Detailmenu for technical details
     </control>
     <control>
       <type>image</type>
-      <id>1</id>
+      <id>0</id>
       <posX>74</posX>
       <posY>200</posY>
       <width>189</width>
@@ -1197,12 +1197,12 @@ Detailmenu for technical details
     </control>
 	<control>
 		<type>image</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>490</posX>
 		<posY>560</posY>
 		<width>790</width>
 		<height>53</height>
-		<texture>bg_facade_line_nofocus.png</texture>
+		texturebg_facade_line_nofocus.pngbg_facade_line_nofocus.png
 		<colordiffuse>77ffffff</colordiffuse>
 		<visible>!Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
@@ -1213,7 +1213,7 @@ Detailmenu for technical details
 	<!--<control>
 		<description>Video/Audio Format</description>
 		<type>fadelabel</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>520</posX>
 		<posY>667</posY>
 		<label>#myfilms.db.mediatype.value | #myfilms.db.calc.format.value | #myfilms.db.resolution.value@#myfilms.db.framerate.value fps | #myfilms.db.size.value MB in #myfilms.db.disks.value File(s)</label>
@@ -1285,7 +1285,7 @@ Detailmenu for technical details
 		<width>35</width>
 		<height>35</height>
 		<align>right</align>
-		<texture>MyFilms\Films_DD.png</texture>
+		textureFilms_DD.pngMyFilms\Films_DD.png
 		<colordiffuse>7fffffff</colordiffuse>
 		<visible>!Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
@@ -1296,7 +1296,7 @@ Detailmenu for technical details
 	<control>
 		<type>fadelabel</type>
 		<description>Optional Item3</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>1244</posX>
 		<posY>630</posY>
 		<width>250</width>
@@ -1316,7 +1316,7 @@ Detailmenu for technical details
 		<posY>0</posY>
 		<width>1680</width>
 		<height>100</height>
-		<texture>MyFilms\gradient_top.png</texture>
+		texturegradient_top.pngMyFilms\gradient_top.png
 		<colordiffuse>90ffffff</colordiffuse>
 		<visible>Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
@@ -1331,7 +1331,7 @@ Detailmenu for technical details
 		<posY>630</posY>
 		<width>1680</width>
 		<height>100</height>
-		<texture>MyFilms\gradient.png</texture>
+		texturegradient.pngMyFilms\gradient.png
 		<visible>Control.HasFocus(10099)</visible>
 		<animation effect="fade" start="100" end="0" time="500">Hidden</animation>
 		<animation effect="fade" start="0" end="100" time="500">Visible</animation>
@@ -1341,7 +1341,7 @@ Detailmenu for technical details
 	<control>
 		<type>label</type>
 		<description>Title (FullColor Fanart View)</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>30</posX>
 		<posY>667</posY>
 		<width>1220</width>
@@ -1357,7 +1357,7 @@ Detailmenu for technical details
 	<control>
 		<type>label</type>
 		<description>Year and Category (FullColor Fanart View)</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>30</posX>
 		<posY>703</posY>
 		<width>1220</width>
@@ -1372,7 +1372,7 @@ Detailmenu for technical details
 	<control>
 		<type>label</type>
 		<description>Runtime and rating (FullColor Fanart View)</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>1115</posX>
 		<posY>694</posY>
 		<width>220</width>
@@ -1402,7 +1402,7 @@ Detailmenu for technical details
 	</control>
 	<control>
 		<type>imagelist</type>
-		<id>1</id>
+		<id>0</id>
 		<posX>1125</posX>
 		<posY>696</posY>
 		<width>302</width>
@@ -1429,7 +1429,7 @@ Detailmenu for technical details
 	<control>
 		<type>image</type>
 		<description>UnWatched Icon</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>377</posX>
 		<posY>633</posY>
 		<width>20</width>
@@ -1444,7 +1444,7 @@ Detailmenu for technical details
 	<control>
 		<type>image</type>
 		<description>Watched Icon</description>
-		<id>1</id>
+		<id>0</id>
 		<posX>377</posX>
 		<posY>633</posY>
 		<width>20</width>
@@ -1462,7 +1462,7 @@ Detailmenu for technical details
 		<control>
 			<description>Movie available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>360</posX>
 			<posY>657</posY>
 			<width>80</width>
@@ -1475,7 +1475,7 @@ Detailmenu for technical details
 		<control>
 			<description>Movie unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>377</posX>
 			<posY>660</posY>
 			<width>20</width>
@@ -1489,7 +1489,7 @@ Detailmenu for technical details
 		<control>
 			<description>Movie available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>377</posX>
 			<posY>660</posY>
 			<width>20</width>
@@ -1506,7 +1506,7 @@ Detailmenu for technical details
 		<control>
 			<description>Trailer available Info Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>365</posX>
 			<posY>686</posY>
 			<width>80</width>
@@ -1521,7 +1521,7 @@ Detailmenu for technical details
 		<control>
 			<description>Trailer unavailable Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>377</posX>
 			<posY>690</posY>
 			<width>20</width>
@@ -1537,7 +1537,7 @@ Detailmenu for technical details
 		<control>
 			<description>Trailer available Icon</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>377</posX>
 			<posY>690</posY>
 			<width>20</width>
@@ -1659,7 +1659,7 @@ Detailmenu for technical details
   <control>
     <description>compatibility stub: ImgID2001</description>
     <type>image</type>
-    <id>2001</id>
+    <id>0</id>
     <posX>-10</posX>
     <posY>-10</posY>
     <width>1</width>

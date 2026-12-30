@@ -87,7 +87,7 @@
 		<control>
 			<type>fadelabel</type>
 			<description>View + Selection</description>
-			<id>1</id>
+			<id>0</id>
 			<posX>425</posX>
 			<posY>77</posY>
 			<width>750</width>

@@ -50,7 +50,7 @@
 		<control>
 			<description>BGLayerVideofilmstripthumb</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_thumb.png</texture>
@@ -59,7 +59,7 @@
 		<control>
 			<description>BGLayerB</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_black.png</texture>
@@ -68,7 +68,7 @@
 		<control>
 			<description>BGLayerB</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_black.png</texture>
@@ -121,7 +121,7 @@
 		<control>
 			<description>Header Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>601</posX>
 			<posY>590</posY>
 			<texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
@@ -132,7 +132,7 @@
 		<control>
 			<description>Number of Series Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>695</posY>
 			<label>#TVSeries.SeriesCount #TVSeries.Translation.Series_Plural.Label</label>
@@ -146,7 +146,7 @@
 		<control>
 			<description>Number of Seasons Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>695</posY>
 			<label>#TVSeries.Series.EpisodeCount #TVSeries.Translation.Episodes.Label</label>
@@ -160,7 +160,7 @@
 		<control>
 			<description>Number of Episodes Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>695</posY>
 			<label>#TVSeries.FilteredEpisodeCount #TVSeries.Translation.Episodes.Label</label>
@@ -174,7 +174,7 @@
 		<control>
 			<description>Number of Groups Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>695</posY>
 			<label>#TVSeries.GroupCount #TVSeries.Translation.Groups.Label</label>

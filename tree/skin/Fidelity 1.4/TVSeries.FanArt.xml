@@ -33,7 +33,7 @@
 		<control>
 			<description>BGLayerVideofilmstripthumb</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_thumb.png</texture>
@@ -42,7 +42,7 @@
 		<control>
 			<description>BGLayerB</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<width>1280</width>
 			<height>720</height>
 			<texture>backgroundlayer_black.png</texture>
@@ -73,7 +73,7 @@
 		<control>
 			<description>Header Image</description>
 			<type>image</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>601</posX>
 			<posY>590</posY>
 			<texture flipY="true" diffuse="Thumb_Mask.png">#header.image</texture>
@@ -86,7 +86,7 @@
 		<control>
 			<description>Index Item Selected Label</description>
 			<type>fadelabel</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>288</posX>
 			<posY>125</posY>
 			<width>711</width>
@@ -188,7 +188,7 @@
 		<control>
 			<description>Number of Fanart Label</description>
 			<type>label</type>
-			<id>1</id>
+			<id>0</id>
 			<posX>640</posX>
 			<posY>695</posY>
 			<label>#TVSeries.FanArt.Count #TVSeries.Translation.FanArt.Label</label>

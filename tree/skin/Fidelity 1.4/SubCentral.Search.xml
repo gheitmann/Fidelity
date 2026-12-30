@@ -104,7 +104,7 @@
             <posY>254</posY>
             <width>228</width>
             <height>177</height>
-            <texture>glassoverlay2.png</texture>
+            textureglassoverlay2.pngglassoverlay2.png
 			<visible>Control.IsVisible(102)</visible>
 			<animation effect="fade" time="250">visiblechange</animation>
 			<animation effect="fade" time="250">WindowClose</animation>
