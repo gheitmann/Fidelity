@@ -2,7 +2,7 @@
 <!-- Extension screenshot slideshow (window 802) for the MediaPortal 1.39 Titan skin, 1920x1080. -->
 <window>
   <id>802</id>
-  <defaultcontrol>2</defaultcontrol>
+  <defaultcontrol>0</defaultcontrol>
   <allowoverlay>no</allowoverlay>
   <disabletopbar>true</disabletopbar>
   <controls>
