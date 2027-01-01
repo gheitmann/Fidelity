@@ -17,10 +17,10 @@ window skins.
 
 | Item | Value |
 |---|---|
-| Package | `Fidelity-1.4.1.3-MP139.mpe1`, 30,867,169 bytes, 1,663 files |
+| Package | `Fidelity-1.4.3.2-MP139.mpe1`, 30,883,977 bytes, 1,668 files |
 | Skin folder | `Fidelity 1.4` (original name kept) |
 | Extension GUID | `b6500acd-94a0-477f-b36c-f1c37a888824` |
-| SHA-256 | `3338cd2728ef118f6d96e5358ac4dd57bae285460d57d37e514bc88353dd420f` |
+| SHA-256 | `780f2ab1adaa9e60fd0c60ae6ea2cda2fd2391bc054e87fdb71a6f07e225157d` |
 | Static audit | 210 XML, 0 parse errors, 0 blocking issues, 0 unknown fonts; 48 unresolved texture names are plugin/logo assets |
 | Client test | x64 and x86: `Main: Skin is Fidelity 1.4 using theme Skin default`; real skin loaded (`Skin Folder ...\data\skin\Fidelity 1.4`); Basic Home renders five-icon menu (Pictures, Music, TV selected, Settings, Videos), analog + digital clock, date and TV caption; no missing textures |
 
